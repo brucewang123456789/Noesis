@@ -1,0 +1,17 @@
+{
+  "model": "qwen25-coder-7b",
+  "repo": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "seed": 17,
+  "epochs": 2,
+  "gradient_accumulation": 2,
+  "action_chunk": 4,
+  "learning_rate": 0.00003,
+  "rank": 8,
+  "alpha": 16,
+  "grad_clip": 1.0,
+  "max_prompt_tokens": 512,
+  "formal_enabled": false,
+  "min_expected_gain": 0.015,
+  "min_greedy_gain": 0.0,
+  "min_positive_sources": 13
+}

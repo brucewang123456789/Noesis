@@ -1,0 +1,12 @@
+{
+  "risk_gate_counterexample": {
+    "before": 0.88,
+    "after_forced_observation": 0.8,
+    "revision": "optional DP, no coarse/refined pruning"
+  },
+  "exact_oracle_vs_brute": 540,
+  "robust_prior_corner_checks": 196236,
+  "strict_multistep_fixture": "4/5",
+  "nondiscriminable_unknown": "DEFER",
+  "status": "MATHEMATICAL_CHECK_PASS"
+}

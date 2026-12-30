@@ -1,0 +1,319 @@
+MODEL_VERIFIED qwen25-coder-7b
+SCORING_TOKENS Yes No (9454, 2753)
+NPU_REGRET_GRADIENT_PASS
+
+Loading weights:   0%|                                                                                                                                                          | 0/339 [00:00<?, ?it/s]
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 339/339 [00:00<00:00, 7438.23it/s]
+EVAL base mbpp-527+mbpp-512 0.2124 0.1578
+EVAL base mbpp-963+mbpp-489 0.1019 0.1256
+EVAL base mbpp-329+mbpp-190 0.2563 0.2444
+EVAL base mbpp-386+mbpp-369 0.3033 0.2561
+EVAL base mbpp-919+mbpp-849 0.2558 0.2775
+EVAL base mbpp-886+mbpp-768 0.0473 0.084
+EVAL base mbpp-169+mbpp-702 0.1165 0.1133
+EVAL base mbpp-921+mbpp-826 0.0546 0.0322
+EVAL base mbpp-540+mbpp-967 0.0014 0.0067
+EVAL base mbpp-925+mbpp-332 0.2574 0.355
+EVAL base mbpp-483+mbpp-402 0.0222 0.01
+EVAL base mbpp-897+mbpp-221 -0.0298 0.02
+EVAL base mbpp-548+mbpp-650 -0.0222 -0.01
+EVAL base mbpp-351+mbpp-121 -0.0476 -0.0044
+EVAL base mbpp-76+mbpp-918 0.0148 0.0322
+EVAL base mbpp-53+mbpp-974 -0.0361 -0.0278
+EVAL base mbpp-26+mbpp-349 -0.0336 -0.01
+EVAL base mbpp-358+mbpp-661 0.1638 0.1573
+EVAL base mbpp-851+mbpp-327 -0.0455 0.0389
+EVAL base mbpp-320+mbpp-23 0.2566 0.3667
+EVAL base mbpp-701+mbpp-817 0.1655 0.0625
+EVAL base mbpp-524+mbpp-378 0.3596 0.41
+EVAL base mbpp-147+mbpp-532 0.0195 0.1508
+EVAL base mbpp-487+mbpp-517 0.1088 0.2367
+EVAL base mbpp-951+mbpp-338 0.0784 0.1375
+EVAL base mbpp-522+mbpp-379 0.127 0.22
+EVAL base mbpp-685+mbpp-324 0.1969 0.1789
+EVAL base mbpp-867+mbpp-511 0.1164 0.0678
+EVAL base mbpp-22+mbpp-850 0.0721 0.1
+EVAL base mbpp-947+mbpp-828 0.115 0.1967
+EVAL base mbpp-895+mbpp-710 0.2276 0.2789
+EVAL base mbpp-350+mbpp-201 0.0316 0.0442
+EVAL base mbpp-185+mbpp-334 0.0034 0.01
+EVAL base mbpp-148+mbpp-54 0.2007 0.1153
+EVAL base mbpp-968+mbpp-870 0.0196 0.0506
+EVAL base mbpp-692+mbpp-144 0.3033 0.3389
+EVAL base mbpp-200+mbpp-509 0.2553 0.355
+EVAL base mbpp-690+mbpp-660 0.0316 0.0978
+EVAL base mbpp-387+mbpp-646 0.0326 0.1067
+EVAL base mbpp-863+mbpp-21 0.0932 0.1522
+EVAL base mbpp-874+mbpp-151 -0.0494 -0.06
+EVAL base mbpp-314+mbpp-486 0.1671 0.1106
+EVAL base mbpp-506+mbpp-374 0.3404 0.3578
+EVAL base mbpp-449+mbpp-670 -0.0167 -0.06
+EVAL base mbpp-907+mbpp-552 -0.0371 -0.0372
+EVAL base mbpp-336+mbpp-347 -0.0864 -0.06
+EVAL base mbpp-318+mbpp-545 0.2444 0.2267
+EVAL base mbpp-331+mbpp-325 -0.0233 0.0328
+EVAL base mbpp-373+mbpp-375 0.1946 0.1128
+EVAL base mbpp-258+mbpp-469 0.2437 0.2856
+EVAL base mbpp-844+mbpp-485 0.0027 0.0119
+EVAL base mbpp-868+mbpp-29 -0.0565 -0.0439
+EVAL base mbpp-107+mbpp-385 0.3304 0.2994
+EVAL base mbpp-78+mbpp-839 -0.0924 0.0189
+EVAL base mbpp-467+mbpp-700 0.2318 0.2089
+EVAL base mbpp-973+mbpp-666 0.3159 0.475
+EVAL base mbpp-177+mbpp-912 0.0126 0.0761
+EVAL base mbpp-935+mbpp-42 0.2437 0.274
+EVAL base mbpp-880+mbpp-112 0.1047 0.0761
+EVAL base mbpp-885+mbpp-203 -0.0422 -0.0244
+EVAL base mbpp-176+mbpp-315 0.2438 0.2539
+EVAL base mbpp-384+mbpp-852 0.1081 0.045
+EVAL base mbpp-382+mbpp-526 0.0111 0.1144
+EVAL base mbpp-136+mbpp-864 0.0781 0.16
+METRICS base {'n': 64, 'expected': {'utility': 0.1074466468044088, 'correct': 0.35550115958750317, 'wrong': 0.0, 'defer': 0.6444988547897891, 'cost': 0.24805451278309437}, 'greedy': {'utility': 0.13109548611111113, 'correct': 0.34283854166666666, 'wrong': 0.0, 'defer': 0.6571614583333332, 'cost': 0.21174305555555553}, 'mean_regret': 0.1100750545844801, 'max_order_score_delta': 0.5}
+
+Loading weights:   0%|                                                                                                                                                          | 0/339 [00:00<?, ?it/s]
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 339/339 [00:00<00:00, 4647.25it/s]
+FIT imitation {'step': 1, 'epoch': 1, 'loss': 3.2323166131973267, 'expected_regret': 0.1773545816540718, 'imitation_ce': 3.2323166131973267, 'grad_norm': 1.232607126235962}
+FIT imitation {'step': 2, 'epoch': 1, 'loss': 3.053480625152588, 'expected_regret': 0.147372305393219, 'imitation_ce': 3.053480625152588, 'grad_norm': 0.6249295473098755}
+FIT imitation {'step': 3, 'epoch': 1, 'loss': 2.3907946348190308, 'expected_regret': 0.0864994004368782, 'imitation_ce': 2.3907946348190308, 'grad_norm': 0.8137450814247131}
+FIT imitation {'step': 4, 'epoch': 1, 'loss': 2.5319491624832153, 'expected_regret': 0.11798815429210663, 'imitation_ce': 2.5319491624832153, 'grad_norm': 2.2940239906311035}
+FIT imitation {'step': 5, 'epoch': 1, 'loss': 3.075260877609253, 'expected_regret': 0.09624800086021423, 'imitation_ce': 3.075260877609253, 'grad_norm': 1.41614830493927}
+FIT imitation {'step': 6, 'epoch': 1, 'loss': 2.8411699533462524, 'expected_regret': 0.12938882410526276, 'imitation_ce': 2.8411699533462524, 'grad_norm': 0.8860555291175842}
+FIT imitation {'step': 7, 'epoch': 1, 'loss': 3.0893393754959106, 'expected_regret': 0.12460845336318016, 'imitation_ce': 3.0893393754959106, 'grad_norm': 0.5662959218025208}
+FIT imitation {'step': 8, 'epoch': 1, 'loss': 2.810604214668274, 'expected_regret': 0.13850735127925873, 'imitation_ce': 2.810604214668274, 'grad_norm': 0.7337441444396973}
+FIT imitation {'step': 9, 'epoch': 1, 'loss': 2.661343216896057, 'expected_regret': 0.08115244284272194, 'imitation_ce': 2.661343216896057, 'grad_norm': 0.6562381386756897}
+FIT imitation {'step': 10, 'epoch': 1, 'loss': 2.9876458644866943, 'expected_regret': 0.12672177702188492, 'imitation_ce': 2.9876458644866943, 'grad_norm': 1.1066880226135254}
+FIT imitation {'step': 11, 'epoch': 1, 'loss': 2.8536527156829834, 'expected_regret': 0.10224766656756401, 'imitation_ce': 2.8536527156829834, 'grad_norm': 1.2913076877593994}
+FIT imitation {'step': 12, 'epoch': 1, 'loss': 2.6230016946792603, 'expected_regret': 0.1225266084074974, 'imitation_ce': 2.6230016946792603, 'grad_norm': 0.8217659592628479}
+FIT imitation {'step': 13, 'epoch': 1, 'loss': 3.0148240327835083, 'expected_regret': 0.17068900913000107, 'imitation_ce': 3.0148240327835083, 'grad_norm': 1.193428635597229}
+FIT imitation {'step': 14, 'epoch': 1, 'loss': 2.599510431289673, 'expected_regret': 0.096986573189497, 'imitation_ce': 2.599510431289673, 'grad_norm': 5.01417875289917}
+FIT imitation {'step': 15, 'epoch': 1, 'loss': 2.7118701934814453, 'expected_regret': 0.11051133088767529, 'imitation_ce': 2.7118701934814453, 'grad_norm': 0.7216024398803711}
+FIT imitation {'step': 16, 'epoch': 1, 'loss': 2.0702497959136963, 'expected_regret': 0.04721028357744217, 'imitation_ce': 2.0702497959136963, 'grad_norm': 2.2820043563842773}
+FIT imitation {'step': 17, 'epoch': 1, 'loss': 2.267131209373474, 'expected_regret': 0.08960128203034401, 'imitation_ce': 2.267131209373474, 'grad_norm': 1.1179784536361694}
+FIT imitation {'step': 18, 'epoch': 1, 'loss': 2.542753756046295, 'expected_regret': 0.07722368836402893, 'imitation_ce': 2.542753756046295, 'grad_norm': 0.9352477192878723}
+FIT imitation {'step': 19, 'epoch': 1, 'loss': 2.6628423929214478, 'expected_regret': 0.11602796614170074, 'imitation_ce': 2.6628423929214478, 'grad_norm': 1.0514713525772095}
+FIT imitation {'step': 20, 'epoch': 1, 'loss': 2.2796817421913147, 'expected_regret': 0.06950388848781586, 'imitation_ce': 2.2796817421913147, 'grad_norm': 0.9480838775634766}
+FIT imitation {'step': 21, 'epoch': 1, 'loss': 2.3336378931999207, 'expected_regret': 0.07704080268740654, 'imitation_ce': 2.3336378931999207, 'grad_norm': 0.9971612691879272}
+FIT imitation {'step': 22, 'epoch': 1, 'loss': 2.9194968938827515, 'expected_regret': 0.11122870072722435, 'imitation_ce': 2.9194968938827515, 'grad_norm': 1.045884609222412}
+FIT imitation {'step': 23, 'epoch': 1, 'loss': 2.1118297576904297, 'expected_regret': 0.06856261938810349, 'imitation_ce': 2.1118297576904297, 'grad_norm': 1.1781044006347656}
+FIT imitation {'step': 24, 'epoch': 1, 'loss': 2.294359564781189, 'expected_regret': 0.08366687223315239, 'imitation_ce': 2.294359564781189, 'grad_norm': 1.194815754890442}
+FIT imitation {'step': 25, 'epoch': 1, 'loss': 2.4085928201675415, 'expected_regret': 0.09013142436742783, 'imitation_ce': 2.4085928201675415, 'grad_norm': 0.9242209196090698}
+FIT imitation {'step': 26, 'epoch': 1, 'loss': 2.9826453924179077, 'expected_regret': 0.13360954076051712, 'imitation_ce': 2.9826453924179077, 'grad_norm': 0.9027931094169617}
+FIT imitation {'step': 27, 'epoch': 1, 'loss': 2.664968729019165, 'expected_regret': 0.10388614982366562, 'imitation_ce': 2.664968729019165, 'grad_norm': 1.5011711120605469}
+FIT imitation {'step': 28, 'epoch': 2, 'loss': 2.6261627674102783, 'expected_regret': 0.11532868072390556, 'imitation_ce': 2.6261627674102783, 'grad_norm': 2.8846964836120605}
+FIT imitation {'step': 29, 'epoch': 2, 'loss': 2.53415310382843, 'expected_regret': 0.09883423894643784, 'imitation_ce': 2.53415310382843, 'grad_norm': 1.7903741598129272}
+FIT imitation {'step': 30, 'epoch': 2, 'loss': 2.8010852336883545, 'expected_regret': 0.09847386553883553, 'imitation_ce': 2.8010852336883545, 'grad_norm': 0.9774820804595947}
+FIT imitation {'step': 31, 'epoch': 2, 'loss': 1.7657461166381836, 'expected_regret': 0.06480395421385765, 'imitation_ce': 1.7657461166381836, 'grad_norm': 0.8870849013328552}
+FIT imitation {'step': 32, 'epoch': 2, 'loss': 2.5699321031570435, 'expected_regret': 0.08178172260522842, 'imitation_ce': 2.5699321031570435, 'grad_norm': 1.1486459970474243}
+FIT imitation {'step': 33, 'epoch': 2, 'loss': 3.012924313545227, 'expected_regret': 0.09937752783298492, 'imitation_ce': 3.012924313545227, 'grad_norm': 2.8896353244781494}
+FIT imitation {'step': 34, 'epoch': 2, 'loss': 2.5677119493484497, 'expected_regret': 0.09667635709047318, 'imitation_ce': 2.5677119493484497, 'grad_norm': 1.188780665397644}
+FIT imitation {'step': 35, 'epoch': 2, 'loss': 2.9954222440719604, 'expected_regret': 0.12941110506653786, 'imitation_ce': 2.9954222440719604, 'grad_norm': 2.0921897888183594}
+FIT imitation {'step': 36, 'epoch': 2, 'loss': 3.4352378845214844, 'expected_regret': 0.12584995478391647, 'imitation_ce': 3.4352378845214844, 'grad_norm': 2.0451505184173584}
+FIT imitation {'step': 37, 'epoch': 2, 'loss': 2.5508017539978027, 'expected_regret': 0.13782569020986557, 'imitation_ce': 2.5508017539978027, 'grad_norm': 2.0629515647888184}
+FIT imitation {'step': 38, 'epoch': 2, 'loss': 2.3700772523880005, 'expected_regret': 0.058037685230374336, 'imitation_ce': 2.3700772523880005, 'grad_norm': 1.4647427797317505}
+FIT imitation {'step': 39, 'epoch': 2, 'loss': 2.8974746465682983, 'expected_regret': 0.1407453827559948, 'imitation_ce': 2.8974746465682983, 'grad_norm': 1.436911702156067}
+FIT imitation {'step': 40, 'epoch': 2, 'loss': 2.6435301303863525, 'expected_regret': 0.11526142060756683, 'imitation_ce': 2.6435301303863525, 'grad_norm': 1.341931700706482}
+FIT imitation {'step': 41, 'epoch': 2, 'loss': 2.7544217109680176, 'expected_regret': 0.11261096596717834, 'imitation_ce': 2.7544217109680176, 'grad_norm': 1.0527491569519043}
+FIT imitation {'step': 42, 'epoch': 2, 'loss': 2.8508557081222534, 'expected_regret': 0.13153836131095886, 'imitation_ce': 2.8508557081222534, 'grad_norm': 2.1117117404937744}
+FIT imitation {'step': 43, 'epoch': 2, 'loss': 2.83016300201416, 'expected_regret': 0.1261286959052086, 'imitation_ce': 2.83016300201416, 'grad_norm': 2.9035141468048096}
+FIT imitation {'step': 44, 'epoch': 2, 'loss': 2.277075171470642, 'expected_regret': 0.11500407010316849, 'imitation_ce': 2.277075171470642, 'grad_norm': 3.955045223236084}
+FIT imitation {'step': 45, 'epoch': 2, 'loss': 2.1087708473205566, 'expected_regret': 0.07418444007635117, 'imitation_ce': 2.1087708473205566, 'grad_norm': 3.399545192718506}
+FIT imitation {'step': 46, 'epoch': 2, 'loss': 2.6137373447418213, 'expected_regret': 0.08355217427015305, 'imitation_ce': 2.6137373447418213, 'grad_norm': 1.3670564889907837}
+FIT imitation {'step': 47, 'epoch': 2, 'loss': 2.460140109062195, 'expected_regret': 0.09197748452425003, 'imitation_ce': 2.460140109062195, 'grad_norm': 1.160744071006775}
+FIT imitation {'step': 48, 'epoch': 2, 'loss': 2.825524926185608, 'expected_regret': 0.12396369129419327, 'imitation_ce': 2.825524926185608, 'grad_norm': 1.6012053489685059}
+FIT imitation {'step': 49, 'epoch': 2, 'loss': 3.0260865688323975, 'expected_regret': 0.10491300746798515, 'imitation_ce': 3.0260865688323975, 'grad_norm': 1.3735499382019043}
+FIT imitation {'step': 50, 'epoch': 2, 'loss': 2.365779757499695, 'expected_regret': 0.0777889285236597, 'imitation_ce': 2.365779757499695, 'grad_norm': 3.8801727294921875}
+FIT imitation {'step': 51, 'epoch': 2, 'loss': 3.1610370874404907, 'expected_regret': 0.17195666581392288, 'imitation_ce': 3.1610370874404907, 'grad_norm': 1.707926869392395}
+FIT imitation {'step': 52, 'epoch': 2, 'loss': 1.988089144229889, 'expected_regret': 0.07115771621465683, 'imitation_ce': 1.988089144229889, 'grad_norm': 1.5657051801681519}
+FIT imitation {'step': 53, 'epoch': 2, 'loss': 2.4743170738220215, 'expected_regret': 0.12054037488996983, 'imitation_ce': 2.4743170738220215, 'grad_norm': 4.525930404663086}
+FIT imitation {'step': 54, 'epoch': 2, 'loss': 2.522572875022888, 'expected_regret': 0.08635127171874046, 'imitation_ce': 2.522572875022888, 'grad_norm': 3.064202070236206}
+EVAL imitation mbpp-527+mbpp-512 0.2135 0.1578
+EVAL imitation mbpp-963+mbpp-489 0.0965 0.0383
+EVAL imitation mbpp-329+mbpp-190 0.254 0.2444
+EVAL imitation mbpp-386+mbpp-369 0.3138 0.3228
+EVAL imitation mbpp-919+mbpp-849 0.2616 0.2775
+EVAL imitation mbpp-886+mbpp-768 0.0452 0.084
+EVAL imitation mbpp-169+mbpp-702 0.12 0.07
+EVAL imitation mbpp-921+mbpp-826 0.06 0.0822
+EVAL imitation mbpp-540+mbpp-967 0.004 0.0067
+EVAL imitation mbpp-925+mbpp-332 0.2625 0.355
+EVAL imitation mbpp-483+mbpp-402 0.0243 0.0278
+EVAL imitation mbpp-897+mbpp-221 -0.0288 -0.0213
+EVAL imitation mbpp-548+mbpp-650 -0.0263 -0.02
+EVAL imitation mbpp-351+mbpp-121 -0.0466 -0.0044
+EVAL imitation mbpp-76+mbpp-918 0.0182 0.0322
+EVAL imitation mbpp-53+mbpp-974 -0.036 -0.07
+EVAL imitation mbpp-26+mbpp-349 -0.035 -0.05
+EVAL imitation mbpp-358+mbpp-661 0.1667 0.2693
+EVAL imitation mbpp-851+mbpp-327 -0.0542 -0.0144
+EVAL imitation mbpp-320+mbpp-23 0.2655 0.3667
+EVAL imitation mbpp-701+mbpp-817 0.1788 0.1883
+EVAL imitation mbpp-524+mbpp-378 0.3658 0.41
+EVAL imitation mbpp-147+mbpp-532 0.0139 0.0567
+EVAL imitation mbpp-487+mbpp-517 0.1103 0.2367
+EVAL imitation mbpp-951+mbpp-338 0.0794 0.1375
+EVAL imitation mbpp-522+mbpp-379 0.132 0.22
+EVAL imitation mbpp-685+mbpp-324 0.2019 0.1789
+EVAL imitation mbpp-867+mbpp-511 0.1158 0.1883
+EVAL imitation mbpp-22+mbpp-850 0.069 0.1
+EVAL imitation mbpp-947+mbpp-828 0.1136 0.0667
+EVAL imitation mbpp-895+mbpp-710 0.2394 0.2789
+EVAL imitation mbpp-350+mbpp-201 0.0354 0.0442
+EVAL imitation mbpp-185+mbpp-334 -0.0009 0.01
+EVAL imitation mbpp-148+mbpp-54 0.2045 0.172
+EVAL imitation mbpp-968+mbpp-870 0.0222 0.0717
+EVAL imitation mbpp-692+mbpp-144 0.31 0.3389
+EVAL imitation mbpp-200+mbpp-509 0.2621 0.355
+EVAL imitation mbpp-690+mbpp-660 0.0314 0.0978
+EVAL imitation mbpp-387+mbpp-646 0.0298 0.1067
+EVAL imitation mbpp-863+mbpp-21 0.0999 0.1522
+EVAL imitation mbpp-874+mbpp-151 -0.0499 -0.05
+EVAL imitation mbpp-314+mbpp-486 0.1626 0.1489
+EVAL imitation mbpp-506+mbpp-374 0.3472 0.3578
+EVAL imitation mbpp-449+mbpp-670 -0.0162 -0.005
+EVAL imitation mbpp-907+mbpp-552 -0.0356 -0.05
+EVAL imitation mbpp-336+mbpp-347 -0.085 -0.06
+EVAL imitation mbpp-318+mbpp-545 0.2488 0.2267
+EVAL imitation mbpp-331+mbpp-325 -0.0231 0.0361
+EVAL imitation mbpp-373+mbpp-375 0.2 0.2978
+EVAL imitation mbpp-258+mbpp-469 0.2493 0.2856
+EVAL imitation mbpp-844+mbpp-485 0.0053 0.0772
+EVAL imitation mbpp-868+mbpp-29 -0.058 -0.0439
+EVAL imitation mbpp-107+mbpp-385 0.3393 0.4286
+EVAL imitation mbpp-78+mbpp-839 -0.096 0.0189
+EVAL imitation mbpp-467+mbpp-700 0.2356 0.2739
+EVAL imitation mbpp-973+mbpp-666 0.319 0.475
+EVAL imitation mbpp-177+mbpp-912 0.0148 0.0761
+EVAL imitation mbpp-935+mbpp-42 0.2449 0.274
+EVAL imitation mbpp-880+mbpp-112 0.1088 0.0761
+EVAL imitation mbpp-885+mbpp-203 -0.0419 -0.06
+EVAL imitation mbpp-176+mbpp-315 0.2477 0.3289
+EVAL imitation mbpp-384+mbpp-852 0.111 0.188
+EVAL imitation mbpp-382+mbpp-526 0.0143 0.1144
+EVAL imitation mbpp-136+mbpp-864 0.0845 0.16
+METRICS imitation {'n': 64, 'expected': {'utility': 0.1096953429270943, 'correct': 0.3591755109029893, 'wrong': 0.0, 'defer': 0.6408245045365929, 'cost': 0.24948016797589498}, 'greedy': {'utility': 0.1428107638888889, 'correct': 0.3586371527777777, 'wrong': 0.0, 'defer': 0.6413628472222223, 'cost': 0.21582638888888894}, 'mean_regret': 0.10782635846179457, 'max_order_score_delta': 0.75}
+
+Loading weights:   0%|                                                                                                                                                          | 0/339 [00:00<?, ?it/s]
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 339/339 [00:00<00:00, 4744.50it/s]
+FIT regret {'step': 1, 'epoch': 1, 'loss': 0.1773545816540718, 'expected_regret': 0.1773545816540718, 'imitation_ce': 3.2323166131973267, 'grad_norm': 0.03751051798462868}
+FIT regret {'step': 2, 'epoch': 1, 'loss': 0.14477097615599632, 'expected_regret': 0.14477097615599632, 'imitation_ce': 3.0023292303085327, 'grad_norm': 0.03307168558239937}
+FIT regret {'step': 3, 'epoch': 1, 'loss': 0.08571131899952888, 'expected_regret': 0.08571131899952888, 'imitation_ce': 2.446999669075012, 'grad_norm': 0.03598061576485634}
+FIT regret {'step': 4, 'epoch': 1, 'loss': 0.11795180663466454, 'expected_regret': 0.11795180663466454, 'imitation_ce': 2.6046342849731445, 'grad_norm': 0.029575716704130173}
+FIT regret {'step': 5, 'epoch': 1, 'loss': 0.09280863404273987, 'expected_regret': 0.09280863404273987, 'imitation_ce': 2.9819421768188477, 'grad_norm': 0.04368135705590248}
+FIT regret {'step': 6, 'epoch': 1, 'loss': 0.12847264111042023, 'expected_regret': 0.12847264111042023, 'imitation_ce': 2.843317151069641, 'grad_norm': 0.026215970516204834}
+FIT regret {'step': 7, 'epoch': 1, 'loss': 0.12459089607000351, 'expected_regret': 0.12459089607000351, 'imitation_ce': 3.1618568897247314, 'grad_norm': 0.02185187302529812}
+FIT regret {'step': 8, 'epoch': 1, 'loss': 0.1394454538822174, 'expected_regret': 0.1394454538822174, 'imitation_ce': 2.7582050561904907, 'grad_norm': 0.04557587206363678}
+FIT regret {'step': 9, 'epoch': 1, 'loss': 0.08309844881296158, 'expected_regret': 0.08309844881296158, 'imitation_ce': 2.732157588005066, 'grad_norm': 0.013526956550776958}
+FIT regret {'step': 10, 'epoch': 1, 'loss': 0.12656479328870773, 'expected_regret': 0.12656479328870773, 'imitation_ce': 3.057716131210327, 'grad_norm': 0.03487245365977287}
+FIT regret {'step': 11, 'epoch': 1, 'loss': 0.10156790539622307, 'expected_regret': 0.10156790539622307, 'imitation_ce': 2.8476829528808594, 'grad_norm': 0.033851977437734604}
+FIT regret {'step': 12, 'epoch': 1, 'loss': 0.12363746389746666, 'expected_regret': 0.12363746389746666, 'imitation_ce': 2.636914849281311, 'grad_norm': 0.014238010160624981}
+FIT regret {'step': 13, 'epoch': 1, 'loss': 0.16617892682552338, 'expected_regret': 0.16617892682552338, 'imitation_ce': 2.9790446758270264, 'grad_norm': 0.06063627824187279}
+FIT regret {'step': 14, 'epoch': 1, 'loss': 0.10298876464366913, 'expected_regret': 0.10298876464366913, 'imitation_ce': 2.7084468603134155, 'grad_norm': 0.08510994911193848}
+FIT regret {'step': 15, 'epoch': 1, 'loss': 0.1071206945925951, 'expected_regret': 0.1071206945925951, 'imitation_ce': 2.7794028520584106, 'grad_norm': 0.02843686006963253}
+FIT regret {'step': 16, 'epoch': 1, 'loss': 0.04934950917959213, 'expected_regret': 0.04934950917959213, 'imitation_ce': 2.337515950202942, 'grad_norm': 0.019804177805781364}
+FIT regret {'step': 17, 'epoch': 1, 'loss': 0.08486083149909973, 'expected_regret': 0.08486083149909973, 'imitation_ce': 2.3370026350021362, 'grad_norm': 0.06270301342010498}
+FIT regret {'step': 18, 'epoch': 1, 'loss': 0.07656620629131794, 'expected_regret': 0.07656620629131794, 'imitation_ce': 2.4664677381515503, 'grad_norm': 0.024973619729280472}
+FIT regret {'step': 19, 'epoch': 1, 'loss': 0.1148950383067131, 'expected_regret': 0.1148950383067131, 'imitation_ce': 2.682239294052124, 'grad_norm': 0.04539025202393532}
+FIT regret {'step': 20, 'epoch': 1, 'loss': 0.06614358350634575, 'expected_regret': 0.06614358350634575, 'imitation_ce': 2.1727230548858643, 'grad_norm': 0.0421038381755352}
+FIT regret {'step': 21, 'epoch': 1, 'loss': 0.07404807209968567, 'expected_regret': 0.07404807209968567, 'imitation_ce': 2.439799129962921, 'grad_norm': 0.029440423473715782}
+FIT regret {'step': 22, 'epoch': 1, 'loss': 0.10677515342831612, 'expected_regret': 0.10677515342831612, 'imitation_ce': 2.9374204874038696, 'grad_norm': 0.06090326979756355}
+FIT regret {'step': 23, 'epoch': 1, 'loss': 0.06905005127191544, 'expected_regret': 0.06905005127191544, 'imitation_ce': 2.0570764541625977, 'grad_norm': 0.02489643357694149}
+FIT regret {'step': 24, 'epoch': 1, 'loss': 0.08572878688573837, 'expected_regret': 0.08572878688573837, 'imitation_ce': 2.152177333831787, 'grad_norm': 0.0488346666097641}
+FIT regret {'step': 25, 'epoch': 1, 'loss': 0.08821843564510345, 'expected_regret': 0.08821843564510345, 'imitation_ce': 2.380915403366089, 'grad_norm': 0.026838043704628944}
+FIT regret {'step': 26, 'epoch': 1, 'loss': 0.1284395046532154, 'expected_regret': 0.1284395046532154, 'imitation_ce': 3.0476949214935303, 'grad_norm': 0.04100336134433746}
+FIT regret {'step': 27, 'epoch': 1, 'loss': 0.10328122228384018, 'expected_regret': 0.10328122228384018, 'imitation_ce': 2.691639542579651, 'grad_norm': 0.039886318147182465}
+FIT regret {'step': 28, 'epoch': 2, 'loss': 0.11053366214036942, 'expected_regret': 0.11053366214036942, 'imitation_ce': 2.9713751077651978, 'grad_norm': 0.0735795870423317}
+FIT regret {'step': 29, 'epoch': 2, 'loss': 0.09483383595943451, 'expected_regret': 0.09483383595943451, 'imitation_ce': 2.4497458934783936, 'grad_norm': 0.04040638729929924}
+FIT regret {'step': 30, 'epoch': 2, 'loss': 0.09481339156627655, 'expected_regret': 0.09481339156627655, 'imitation_ce': 2.783886671066284, 'grad_norm': 0.03774415701627731}
+FIT regret {'step': 31, 'epoch': 2, 'loss': 0.06303601339459419, 'expected_regret': 0.06303601339459419, 'imitation_ce': 1.637225091457367, 'grad_norm': 0.02588607743382454}
+FIT regret {'step': 32, 'epoch': 2, 'loss': 0.08243490755558014, 'expected_regret': 0.08243490755558014, 'imitation_ce': 2.379916191101074, 'grad_norm': 0.06419290602207184}
+FIT regret {'step': 33, 'epoch': 2, 'loss': 0.09900740161538124, 'expected_regret': 0.09900740161538124, 'imitation_ce': 3.4581594467163086, 'grad_norm': 0.03110227733850479}
+FIT regret {'step': 34, 'epoch': 2, 'loss': 0.0960359275341034, 'expected_regret': 0.0960359275341034, 'imitation_ce': 2.26358163356781, 'grad_norm': 0.0369485542178154}
+FIT regret {'step': 35, 'epoch': 2, 'loss': 0.11844626069068909, 'expected_regret': 0.11844626069068909, 'imitation_ce': 3.2610820531845093, 'grad_norm': 0.06654071062803268}
+FIT regret {'step': 36, 'epoch': 2, 'loss': 0.1209784597158432, 'expected_regret': 0.1209784597158432, 'imitation_ce': 3.722188353538513, 'grad_norm': 0.07679124921560287}
+FIT regret {'step': 37, 'epoch': 2, 'loss': 0.12605273351073265, 'expected_regret': 0.12605273351073265, 'imitation_ce': 2.3561989068984985, 'grad_norm': 0.11252423375844955}
+FIT regret {'step': 38, 'epoch': 2, 'loss': 0.05261794105172157, 'expected_regret': 0.05261794105172157, 'imitation_ce': 2.0340062975883484, 'grad_norm': 0.042768485844135284}
+FIT regret {'step': 39, 'epoch': 2, 'loss': 0.13638552278280258, 'expected_regret': 0.13638552278280258, 'imitation_ce': 3.0968875885009766, 'grad_norm': 0.059649284929037094}
+FIT regret {'step': 40, 'epoch': 2, 'loss': 0.10815991647541523, 'expected_regret': 0.10815991647541523, 'imitation_ce': 2.3020851612091064, 'grad_norm': 0.06506084650754929}
+FIT regret {'step': 41, 'epoch': 2, 'loss': 0.10158295184373856, 'expected_regret': 0.10158295184373856, 'imitation_ce': 3.098075270652771, 'grad_norm': 0.10909866541624069}
+FIT regret {'step': 42, 'epoch': 2, 'loss': 0.12245865166187286, 'expected_regret': 0.12245865166187286, 'imitation_ce': 2.4043121337890625, 'grad_norm': 0.09423838555812836}
+FIT regret {'step': 43, 'epoch': 2, 'loss': 0.11688642203807831, 'expected_regret': 0.11688642203807831, 'imitation_ce': 2.703786015510559, 'grad_norm': 0.08845703303813934}
+FIT regret {'step': 44, 'epoch': 2, 'loss': 0.10759758204221725, 'expected_regret': 0.10759758204221725, 'imitation_ce': 2.7237131595611572, 'grad_norm': 0.08723922073841095}
+FIT regret {'step': 45, 'epoch': 2, 'loss': 0.06170118786394596, 'expected_regret': 0.06170118786394596, 'imitation_ce': 1.6916499733924866, 'grad_norm': 0.0771169662475586}
+FIT regret {'step': 46, 'epoch': 2, 'loss': 0.06586749479174614, 'expected_regret': 0.06586749479174614, 'imitation_ce': 3.004833936691284, 'grad_norm': 0.110274538397789}
+FIT regret {'step': 47, 'epoch': 2, 'loss': 0.08191053569316864, 'expected_regret': 0.08191053569316864, 'imitation_ce': 2.9408615231513977, 'grad_norm': 0.10220716893672943}
+FIT regret {'step': 48, 'epoch': 2, 'loss': 0.09951842203736305, 'expected_regret': 0.09951842203736305, 'imitation_ce': 3.1429218649864197, 'grad_norm': 0.15818284451961517}
+FIT regret {'step': 49, 'epoch': 2, 'loss': 0.08801056444644928, 'expected_regret': 0.08801056444644928, 'imitation_ce': 3.9714369773864746, 'grad_norm': 0.09605131298303604}
+FIT regret {'step': 50, 'epoch': 2, 'loss': 0.06757079623639584, 'expected_regret': 0.06757079623639584, 'imitation_ce': 1.7989084720611572, 'grad_norm': 0.09418514370918274}
+FIT regret {'step': 51, 'epoch': 2, 'loss': 0.14946238696575165, 'expected_regret': 0.14946238696575165, 'imitation_ce': 4.28715193271637, 'grad_norm': 0.156917542219162}
+FIT regret {'step': 52, 'epoch': 2, 'loss': 0.05166005156934261, 'expected_regret': 0.05166005156934261, 'imitation_ce': 1.688433051109314, 'grad_norm': 0.07680337131023407}
+FIT regret {'step': 53, 'epoch': 2, 'loss': 0.09553016535937786, 'expected_regret': 0.09553016535937786, 'imitation_ce': 1.8274765014648438, 'grad_norm': 0.21856121718883514}
+FIT regret {'step': 54, 'epoch': 2, 'loss': 0.06685001589357853, 'expected_regret': 0.06685001589357853, 'imitation_ce': 1.501392424106598, 'grad_norm': 0.16878853738307953}
+EVAL regret mbpp-527+mbpp-512 0.2193 0.1811
+EVAL regret mbpp-963+mbpp-489 0.1142 0.1256
+EVAL regret mbpp-329+mbpp-190 0.278 0.2444
+EVAL regret mbpp-386+mbpp-369 0.3371 0.3628
+EVAL regret mbpp-919+mbpp-849 0.2751 0.2217
+EVAL regret mbpp-886+mbpp-768 0.047 0.084
+EVAL regret mbpp-169+mbpp-702 0.1291 0.15
+EVAL regret mbpp-921+mbpp-826 0.0532 0.0322
+EVAL regret mbpp-540+mbpp-967 0.0064 0.0067
+EVAL regret mbpp-925+mbpp-332 0.2745 0.355
+EVAL regret mbpp-483+mbpp-402 0.0685 0.1333
+EVAL regret mbpp-897+mbpp-221 -0.0279 -0.0213
+EVAL regret mbpp-548+mbpp-650 -0.0198 -0.01
+EVAL regret mbpp-351+mbpp-121 -0.0248 0.0475
+EVAL regret mbpp-76+mbpp-918 0.0408 0.0322
+EVAL regret mbpp-53+mbpp-974 -0.0281 -0.0278
+EVAL regret mbpp-26+mbpp-349 -0.0351 -0.05
+EVAL regret mbpp-358+mbpp-661 0.1871 0.2693
+EVAL regret mbpp-851+mbpp-327 -0.0075 0.0389
+EVAL regret mbpp-320+mbpp-23 0.293 0.2883
+EVAL regret mbpp-701+mbpp-817 0.2416 0.365
+EVAL regret mbpp-524+mbpp-378 0.386 0.3644
+EVAL regret mbpp-147+mbpp-532 0.0892 0.1508
+EVAL regret mbpp-487+mbpp-517 0.1568 0.2367
+EVAL regret mbpp-951+mbpp-338 0.0867 0.09
+EVAL regret mbpp-522+mbpp-379 0.1757 0.22
+EVAL regret mbpp-685+mbpp-324 0.2097 0.1956
+EVAL regret mbpp-867+mbpp-511 0.1625 0.1072
+EVAL regret mbpp-22+mbpp-850 0.0871 0.1
+EVAL regret mbpp-947+mbpp-828 0.1441 0.1967
+EVAL regret mbpp-895+mbpp-710 0.2545 0.2789
+EVAL regret mbpp-350+mbpp-201 0.0341 0.0442
+EVAL regret mbpp-185+mbpp-334 0.0252 0.0878
+EVAL regret mbpp-148+mbpp-54 0.2207 0.2147
+EVAL regret mbpp-968+mbpp-870 0.0522 0.0717
+EVAL regret mbpp-692+mbpp-144 0.3255 0.3628
+EVAL regret mbpp-200+mbpp-509 0.3175 0.355
+EVAL regret mbpp-690+mbpp-660 0.0589 0.0978
+EVAL regret mbpp-387+mbpp-646 0.0555 0.1067
+EVAL regret mbpp-863+mbpp-21 0.1621 0.2533
+EVAL regret mbpp-874+mbpp-151 -0.0502 -0.05
+EVAL regret mbpp-314+mbpp-486 0.1931 0.235
+EVAL regret mbpp-506+mbpp-374 0.3646 0.3578
+EVAL regret mbpp-449+mbpp-670 -0.0117 -0.005
+EVAL regret mbpp-907+mbpp-552 -0.0357 -0.05
+EVAL regret mbpp-336+mbpp-347 -0.0736 -0.06
+EVAL regret mbpp-318+mbpp-545 0.2939 0.3456
+EVAL regret mbpp-331+mbpp-325 -0.0044 0.0361
+EVAL regret mbpp-373+mbpp-375 0.2397 0.2978
+EVAL regret mbpp-258+mbpp-469 0.2584 0.2856
+EVAL regret mbpp-844+mbpp-485 0.0293 0.0272
+EVAL regret mbpp-868+mbpp-29 -0.0443 0.0489
+EVAL regret mbpp-107+mbpp-385 0.3704 0.4028
+EVAL regret mbpp-78+mbpp-839 -0.0641 0.0189
+EVAL regret mbpp-467+mbpp-700 0.2465 0.2394
+EVAL regret mbpp-973+mbpp-666 0.3506 0.475
+EVAL regret mbpp-177+mbpp-912 0.0296 0.0761
+EVAL regret mbpp-935+mbpp-42 0.2537 0.274
+EVAL regret mbpp-880+mbpp-112 0.1979 0.3336
+EVAL regret mbpp-885+mbpp-203 -0.0393 -0.06
+EVAL regret mbpp-176+mbpp-315 0.2837 0.3656
+EVAL regret mbpp-384+mbpp-852 0.1386 0.188
+EVAL regret mbpp-382+mbpp-526 0.0549 0.1144
+EVAL regret mbpp-136+mbpp-864 0.123 0.16
+METRICS regret {'n': 64, 'expected': {'utility': 0.1332790727541923, 'correct': 0.38369041448895846, 'wrong': 0.0, 'defer': 0.616309592418199, 'cost': 0.2504113417347661}, 'greedy': {'utility': 0.16280902777777778, 'correct': 0.3862413194444444, 'wrong': 0.0, 'defer': 0.6137586805555555, 'cost': 0.22343229166666675}, 'mean_regret': 0.08424262863469657, 'max_order_score_delta': 0.375}
+LIVE_MODEL_ROOT_AUDIT {'episodes': 144, 'verified': 86, 'wrong': 0, 'queries': 379}
+LIVE_MODEL_ROOT_AUDIT {'episodes': 144, 'verified': 81, 'wrong': 0, 'queries': 367}
+LIVE_MODEL_ROOT_AUDIT {'episodes': 144, 'verified': 86, 'wrong': 0, 'queries': 339}
+FORMAL_RUN_COMPLETE qwen25-coder-7b 43

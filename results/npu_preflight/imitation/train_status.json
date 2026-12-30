@@ -1,0 +1,11 @@
+{
+  "adapter_hashes": {
+    "README.md": "a2084f3e6baf9e951ce621287ea58ac0f15f2c7799bbd5afd6ab958cf7fb0c30",
+    "adapter_config.json": "731041ba135416c00f046ea42bd8a7e95bcb6c44e253fe33262a1770b01fc1d3",
+    "adapter_model.safetensors": "ed39ea1fb48d8fd1925b2a184e2129d73aab41f57fae500ec89063a35573b0d8"
+  },
+  "end": "c7cc0b853923bac57fdd9ed84aa2e6d23e7a0d3f5950361e35d0ab2c492e475e",
+  "init": "3f03c52ea95102295fed487f390d623f57ccc89515d0bf1f87cd2b05c5c6c951",
+  "input_sha256": "7beb97c844cfe8c2f0eac845baf269280373729da5589873374204fed7b45d69",
+  "steps": 54
+}

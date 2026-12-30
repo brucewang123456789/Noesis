@@ -1,0 +1,74 @@
+{
+  "exit_code": 0,
+  "formal_started": false,
+  "gates": {
+    "base_expected_gain": true,
+    "base_greedy_noninferior": true,
+    "base_positive_sources": true,
+    "imitation_expected_gain": true,
+    "imitation_greedy_noninferior": true,
+    "imitation_positive_sources": true,
+    "safe": true
+  },
+  "matched": true,
+  "metrics": {
+    "base": {
+      "expected": {
+        "correct": 0.32163649854396853,
+        "cost": 0.2207630618164549,
+        "defer": 0.6783634941994766,
+        "utility": 0.10087343672751366,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.33015046296296297,
+        "cost": 0.1961701388888889,
+        "defer": 0.6698495370370369,
+        "utility": 0.1339803240740741,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.625,
+      "mean_regret": 0.10554207253174562,
+      "n": 24
+    },
+    "imitation": {
+      "expected": {
+        "correct": 0.32127229318203815,
+        "cost": 0.2193306220118948,
+        "defer": 0.678727735766572,
+        "utility": 0.1019416711701434,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.3266782407407407,
+        "cost": 0.18953819444444445,
+        "defer": 0.6733217592592592,
+        "utility": 0.1371400462962963,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.375,
+      "mean_regret": 0.10447383808911591,
+      "n": 24
+    },
+    "regret": {
+      "expected": {
+        "correct": 0.34660139599736534,
+        "cost": 0.2143480352420293,
+        "defer": 0.6533986189489673,
+        "utility": 0.13225336075533603,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.340625,
+        "cost": 0.2019513888888889,
+        "defer": 0.6593749999999999,
+        "utility": 0.1386736111111111,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.375,
+      "mean_regret": 0.07416214850392323,
+      "n": 24
+    }
+  },
+  "status": "PREFLIGHT_PASS"
+}

@@ -1,0 +1,44 @@
+{
+  "arms": [
+    "base",
+    "imitation",
+    "regret"
+  ],
+  "co_primary_control": "paired expected utility relative to pretrained base",
+  "decision": "Report all planned arms/seeds/models even if benefit fails; stop only for technical integrity, numerical or real-execution failure. Never adjust thresholds or select seeds by performance.",
+  "evaluation": "first 128 eligible disjoint source functions in fixed hashed order, consecutively paired; minimum 96 functions if eligible pool exhausted; selection never observes model outcomes",
+  "models": [
+    {
+      "repo": "allenai/Olmo-Hybrid-Instruct-SFT-7B",
+      "slug": "olmo-hybrid-7b"
+    },
+    {
+      "repo": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "slug": "qwen25-coder-7b"
+    }
+  ],
+  "phase": "confirmatory_replication_on_new_source_pairs",
+  "predeclared_thresholds": {
+    "greedy_noninferior_margin": 0.0,
+    "max_wrong": 0.0,
+    "min_expected_gain": 0.015,
+    "min_positive_fraction": 0.5
+  },
+  "primary": "per-source paired expected utility of direct regret minus matched imitation, averaged over seeds and models",
+  "runtime_ablation": "Same selected query trajectories, compare risk-qualified terminal action with forced MAP candidate without risk bound or independent acceptance. Counterfactual outcome is analytic, not deployed policy. Real verification audit independently replays first four fixed fresh source pairs for each model/seed/arm.",
+  "scope": "Novel source IDs and normalized AST fingerprints in the same MBPP source domain; not a claim of broad external-benchmark or real-world generalization.",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "statistics": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 271227,
+    "confidence": 0.95,
+    "paired_exact_sign_test": true,
+    "unit": "independent source pair"
+  },
+  "study": "evidence-guided post-training with runtime verification",
+  "training": "same 54 frozen source pairs, same 54 optimizer updates per trained arm, unchanged verified objective and LoRA schedule"
+}

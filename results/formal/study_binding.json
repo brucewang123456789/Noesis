@@ -1,0 +1,41 @@
+{
+  "data_sha": "7ff9e0803898ad19c66262eeac845d70f922a809b7dd4c7c7afeb0d64c4e4ab5",
+  "models": {
+    "olmo-hybrid-7b": {
+      "files": {
+        "README.md": "f9b0ba7d7022b6f23604f93750c38cbcb191efaf67da4aa53550ba60ff544e68",
+        "chat_template.jinja": "a3d6a7ad3fde8e26fa9953d80ac30682f7d56ac1d03f3428910a4239a4e23bef",
+        "config.json": "a14d7d23675ad129225d132f7f0e3a3b2a485aa281a4c91ac643465de62f36a0",
+        "merges.txt": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+        "model.safetensors": "68c7ee48418b08335789f3488ac3150b4043cfe2356bf9c70c9cecd5358fa2a3",
+        "special_tokens_map.json": "4cb2b52960bababa8ec27153831e405ef7811e3fad1226106e09c28e715cfb21",
+        "tokenizer.json": "7738a25c46a6043a0e2e605138851baa450269ce9d800af6ca9bf6192e45510c",
+        "tokenizer_config.json": "2650f83185864dd48845c226b06d35961af1b6c0bea883ee022e317b13fa9d7d",
+        "vocab.json": "d8eb44d0d51f5e39c9b14825ca8bd10a2500f99c438ca81d4462f0263acd3b53"
+      },
+      "repo": "allenai/Olmo-Hybrid-Instruct-SFT-7B",
+      "revision": "15ec262d91de5a2729e445a1c190c17573239a8a"
+    },
+    "qwen25-coder-7b": {
+      "files": {
+        "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        "README.md": "3c090be37f829adc1e4cdb78733667437732541470430ab2cd785d7f0d460077",
+        "config.json": "c0242402ad6a13b331ea320feea8c7e3776ffb7a4eff0757b9cd667e116d9a28",
+        "generation_config.json": "1a628a5775bc69cde01c6749a531150ca4d3189652c618a174f7077923acf3b1",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "model-00001-of-00004.safetensors": "0b6f069918b07c064cbba8ae4f00f529aa9bbf84b7cdfcb7fc2694a40f6aa8ef",
+        "model-00002-of-00004.safetensors": "c3d46733e7aa054ea7b063fbccd0a5a08446e7bd1814bef26936c5aa1331da62",
+        "model-00003-of-00004.safetensors": "9fe45dacee087385b3d2d6dd27a7413a8a56d95f145772facc148fa86fc73446",
+        "model-00004-of-00004.safetensors": "5aa6e5cbe642377fd441fb4e60e83cca96b2bcd9820e245b9ea06d94653f17f2",
+        "model.safetensors.index.json": "998a078123ffc97763690de7f2a677eb89168af5eaf8a5e12e6bc24d18e25bdb",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "959e7f1d9a1b7641a6d6ce05ca97b75c7894fcb66cbe5a040406458fb1128ee4",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "repo": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242"
+    }
+  },
+  "release_sha": "fad994de2160a1924ba9961f65055b6c8a15ee673b1f0198b17e2120b96923eb",
+  "study_sha": "cbb5bc78a3dcd38f8b4af8e4bbf33283459df7fe62267061852003e0370a63b0"
+}

@@ -1,0 +1,3066 @@
+[
+  {
+    "compact_seconds": 0.00010195999999496053,
+    "compact_states": 13,
+    "full_seconds": 0.0003919780000103401,
+    "group": "21340a6b2f04a994a299babb13f9ba1c6c2e37004e73186a7836f0b686f242f2",
+    "id": "mbpp-448",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "utility": 0.7833333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09166666666666666,
+        "defer": 0.16666666666666666,
+        "utility": 0.7416666666666667,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09166666666666666,
+        "defer": 0.16666666666666666,
+        "utility": 0.7416666666666667,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06041666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7729166666666667,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 4.11810000002788e-05,
+    "compact_states": 5,
+    "full_seconds": 0.00023043999999572407,
+    "group": "1ccfb675f2156b51f31ff497b2fc4644b24f4daf323a3498614012c040884fc3",
+    "id": "mbpp-127",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.2733333333333333
+      },
+      "cheap": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 5.2026999981080735e-05,
+    "compact_states": 7,
+    "full_seconds": 0.0004905939999844122,
+    "group": "00452a50a8d4fe48a7a86124a7b074f13acff75c4c85646c470a919f1e46eb0c",
+    "id": "mbpp-554",
+    "merged": 3,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7733333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07666666666666666,
+        "defer": 0.16666666666666666,
+        "utility": 0.7566666666666667,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 2,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.0002569389999962368,
+    "compact_states": 24,
+    "full_seconds": 0.0008858360000090215,
+    "group": "f980486a902d75b7755c9904831a6a3cd5a156b81db0eb177f611a2a8446a745",
+    "id": "mbpp-165",
+    "merged": 23,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          4,
+          0,
+          2
+        ],
+        "utility": 0.7533333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11,
+        "defer": 0.16666666666666666,
+        "utility": 0.7233333333333334,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11,
+        "defer": 0.16666666666666666,
+        "utility": 0.7233333333333334,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.10033333333333333,
+        "defer": 0.16666666666666666,
+        "utility": 0.733,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 2,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 4.314399998861518e-05,
+    "compact_states": 5,
+    "full_seconds": 0.0002553559999967092,
+    "group": "22bbb595d0c42f66f35277bce3a162c743d2e765ea7cb3a2ff7b307a999f1df6",
+    "id": "mbpp-119",
+    "merged": 5,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.69
+      },
+      "cheap": {
+        "correct": 0.75,
+        "cost": 0.06,
+        "defer": 0.25,
+        "utility": 0.69,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.75,
+        "cost": 0.06,
+        "defer": 0.25,
+        "utility": 0.69,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.75,
+        "cost": 0.06,
+        "defer": 0.25,
+        "utility": 0.69,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.75,
+        "cost": 0.06,
+        "defer": 0.25,
+        "utility": 0.69,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.75,
+        "cost": 0.06,
+        "defer": 0.25,
+        "utility": 0.69,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.75,
+        "cost": 0.06666666666666667,
+        "defer": 0.25,
+        "utility": 0.6833333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 4
+  },
+  {
+    "compact_seconds": 0.00026306800000952535,
+    "compact_states": 16,
+    "full_seconds": 0.0006030510000130107,
+    "group": "e304f212ed3f7587d44db60e28a5e1035ce8c875928686b5e6272f29fe5dfffa",
+    "id": "mbpp-438",
+    "merged": 16,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7266666666666667
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.10666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7266666666666667,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.10666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7266666666666667,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.10666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7266666666666667,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.10666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7266666666666667,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.10666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7266666666666667,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.1111111111111111,
+        "defer": 0.16666666666666666,
+        "utility": 0.7222222222222222,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.00012539499999775217,
+    "compact_states": 16,
+    "full_seconds": 0.0005461060000016005,
+    "group": "6d8def36d67eda67bab245561605c30d013bec040107aee402ddc1f23f1acdf8",
+    "id": "mbpp-605",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          5,
+          0,
+          1
+        ],
+        "utility": 0.4166666666666667
+      },
+      "cheap": {
+        "correct": 0.5,
+        "cost": 0.1,
+        "defer": 0.5,
+        "utility": 0.4,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.5,
+        "cost": 0.08333333333333333,
+        "defer": 0.5,
+        "utility": 0.4166666666666667,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.5,
+        "cost": 0.1,
+        "defer": 0.5,
+        "utility": 0.4,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.5,
+        "cost": 0.08333333333333333,
+        "defer": 0.5,
+        "utility": 0.4166666666666667,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.5,
+        "cost": 0.08333333333333333,
+        "defer": 0.5,
+        "utility": 0.4166666666666667,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.5,
+        "cost": 0.10416666666666667,
+        "defer": 0.5,
+        "utility": 0.3958333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 8.595700001023943e-05,
+    "compact_states": 13,
+    "full_seconds": 0.0007342440000002171,
+    "group": "a16912fab2bd33932c8d61cab67a25c13be76a36595f39c5e3a8a94a06bf35a2",
+    "id": "mbpp-135",
+    "merged": 6,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "utility": 0.7833333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09166666666666666,
+        "defer": 0.16666666666666666,
+        "utility": 0.7416666666666667,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09166666666666666,
+        "defer": 0.16666666666666666,
+        "utility": 0.7416666666666667,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06305555555555556,
+        "defer": 0.16666666666666666,
+        "utility": 0.7702777777777777,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 2,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.0001154910000025211,
+    "compact_states": 9,
+    "full_seconds": 0.0003347539999936089,
+    "group": "2015da91b8183bce391776884181199abc6a5fbe7d517392684a667b0451c044",
+    "id": "mbpp-74",
+    "merged": 6,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.59
+      },
+      "cheap": {
+        "correct": 0.75,
+        "cost": 0.16,
+        "defer": 0.25,
+        "utility": 0.59,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.75,
+        "cost": 0.16,
+        "defer": 0.25,
+        "utility": 0.59,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.75,
+        "cost": 0.16,
+        "defer": 0.25,
+        "utility": 0.59,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.75,
+        "cost": 0.16,
+        "defer": 0.25,
+        "utility": 0.59,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.75,
+        "cost": 0.16,
+        "defer": 0.25,
+        "utility": 0.59,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": true,
+    "worlds": 4
+  },
+  {
+    "compact_seconds": 0.00019597899998302637,
+    "compact_states": 21,
+    "full_seconds": 0.0008793480000122145,
+    "group": "aede54a35ce922b89110fd987e3e4af22e688921ed8c9d07fc44893d856caac0",
+    "id": "mbpp-802",
+    "merged": 12,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          4,
+          1
+        ],
+        "utility": 0.5766666666666667
+      },
+      "cheap": {
+        "correct": 0.6666666666666666,
+        "cost": 0.11,
+        "defer": 0.3333333333333333,
+        "utility": 0.5566666666666666,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.6666666666666666,
+        "cost": 0.09,
+        "defer": 0.3333333333333333,
+        "utility": 0.5766666666666667,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.6666666666666666,
+        "cost": 0.11,
+        "defer": 0.3333333333333333,
+        "utility": 0.5566666666666666,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.6666666666666666,
+        "cost": 0.09,
+        "defer": 0.3333333333333333,
+        "utility": 0.5766666666666667,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.6666666666666666,
+        "cost": 0.09,
+        "defer": 0.3333333333333333,
+        "utility": 0.5766666666666667,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.6666666666666666,
+        "cost": 0.1055,
+        "defer": 0.3333333333333333,
+        "utility": 0.5611666666666667,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 8.86210000032861e-05,
+    "compact_states": 11,
+    "full_seconds": 0.0007677429999830565,
+    "group": "aaea1638f2cc74846a04a4b4ed28d5d7ea0875471789ccce903679a4b83f0c01",
+    "id": "mbpp-162",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7666666666666667
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7666666666666667,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7666666666666667,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7666666666666667,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7666666666666667,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7666666666666667,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7666666666666667,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 5.290799998647344e-05,
+    "compact_states": 7,
+    "full_seconds": 0.0005935560000125406,
+    "group": "dda9d39873356f719f4332f9bd87576d693d991bdfa1307c87e3f1803926ea63",
+    "id": "mbpp-641",
+    "merged": 3,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7833333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.00018007599999236845,
+    "compact_states": 23,
+    "full_seconds": 0.001197618000020384,
+    "group": "4fa6653eba1cc5ad5a120ee5693b4be48d26d793fea859469f59847148f1129e",
+    "id": "mbpp-617",
+    "merged": 12,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          1,
+          0,
+          4
+        ],
+        "utility": 0.7233333333333334
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.13,
+        "defer": 0.16666666666666666,
+        "utility": 0.7033333333333334,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11,
+        "defer": 0.16666666666666666,
+        "utility": 0.7233333333333334,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.13,
+        "defer": 0.16666666666666666,
+        "utility": 0.7033333333333334,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11,
+        "defer": 0.16666666666666666,
+        "utility": 0.7233333333333334,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11,
+        "defer": 0.16666666666666666,
+        "utility": 0.7233333333333334,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.123,
+        "defer": 0.16666666666666666,
+        "utility": 0.7103333333333334,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 7.841499999017287e-05,
+    "compact_states": 10,
+    "full_seconds": 0.0006245520000049964,
+    "group": "a842e1ef44e020df2be9a683a79947515206752733633c13ca282323e96bb4f9",
+    "id": "mbpp-629",
+    "merged": 5,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "utility": 0.7733333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07333333333333333,
+        "defer": 0.16666666666666666,
+        "utility": 0.76,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 2.8651999997464372e-05,
+    "compact_states": 3,
+    "full_seconds": 0.00010534599999800776,
+    "group": "bc426bdd58d8c848252726e306200ca8a657c909360b1d171b2ceedbfb0e10ae",
+    "id": "mbpp-223",
+    "merged": 3,
+    "metrics": {
+      "best_open_loop": {
+        "order": [],
+        "utility": 0.0
+      },
+      "cheap": {
+        "correct": 0.0,
+        "cost": 0.06,
+        "defer": 1.0,
+        "utility": -0.06,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.0,
+        "cost": 0.06,
+        "defer": 1.0,
+        "utility": -0.06,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.0,
+        "cost": 0.07,
+        "defer": 1.0,
+        "utility": -0.07,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.0,
+        "cost": 0.0675,
+        "defer": 1.0,
+        "utility": -0.0675,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 4
+  },
+  {
+    "compact_seconds": 8.962300000803225e-05,
+    "compact_states": 11,
+    "full_seconds": 0.0006397839999863209,
+    "group": "2e878310bb12f70c52d5da3e2ded3ea53cd49b21155c124780039e38505117ae",
+    "id": "mbpp-66",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7533333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 9.232600001496394e-05,
+    "compact_states": 9,
+    "full_seconds": 0.0005111339999928077,
+    "group": "c7366cb0faad1542c3095d871cf2b3257610bbcdba2976e7b7711f2cb7e326c2",
+    "id": "mbpp-472",
+    "merged": 12,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.63
+      },
+      "cheap": {
+        "correct": 0.75,
+        "cost": 0.12,
+        "defer": 0.25,
+        "utility": 0.63,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.75,
+        "cost": 0.12,
+        "defer": 0.25,
+        "utility": 0.63,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.75,
+        "cost": 0.12,
+        "defer": 0.25,
+        "utility": 0.63,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.75,
+        "cost": 0.12,
+        "defer": 0.25,
+        "utility": 0.63,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.75,
+        "cost": 0.12,
+        "defer": 0.25,
+        "utility": 0.63,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": true,
+    "worlds": 4
+  },
+  {
+    "compact_seconds": 6.374400001618596e-05,
+    "compact_states": 8,
+    "full_seconds": 0.00047811600001068655,
+    "group": "325d36803b63dd79ac64815ea040876ec0b12b7486b267242d23b56fbb132cdb",
+    "id": "mbpp-567",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.18
+      },
+      "cheap": {
+        "correct": 0.25,
+        "cost": 0.1225,
+        "defer": 0.75,
+        "utility": 0.1275,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.25,
+        "cost": 0.1225,
+        "defer": 0.75,
+        "utility": 0.1275,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.25,
+        "cost": 0.1225,
+        "defer": 0.75,
+        "utility": 0.1275,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.25,
+        "cost": 0.07,
+        "defer": 0.75,
+        "utility": 0.18,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.25,
+        "cost": 0.07,
+        "defer": 0.75,
+        "utility": 0.18,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.25,
+        "cost": 0.1225,
+        "defer": 0.75,
+        "utility": 0.1275,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 4
+  },
+  {
+    "compact_seconds": 4.506600001263905e-05,
+    "compact_states": 7,
+    "full_seconds": 0.00040524799999275274,
+    "group": "33082924f5680ef39a1e3e7e89ecf631268eb74c0b4254943bc75b65be5e3d30",
+    "id": "mbpp-266",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7733333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.77,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.00019636999999761429,
+    "compact_states": 21,
+    "full_seconds": 0.0009221220000199537,
+    "group": "6133b5092e0653d928503ab634620a69f1b90e5887f503b57342a34b021eb7f5",
+    "id": "mbpp-69",
+    "merged": 15,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.36
+      },
+      "cheap": {
+        "correct": 0.5,
+        "cost": 0.14,
+        "defer": 0.5,
+        "utility": 0.36,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.5,
+        "cost": 0.14,
+        "defer": 0.5,
+        "utility": 0.36,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.5,
+        "cost": 0.14,
+        "defer": 0.5,
+        "utility": 0.36,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.5,
+        "cost": 0.14,
+        "defer": 0.5,
+        "utility": 0.36,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.5,
+        "cost": 0.15291666666666667,
+        "defer": 0.5,
+        "utility": 0.34708333333333335,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": true,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 6.506599999056562e-05,
+    "compact_states": 8,
+    "full_seconds": 0.00028405899999484063,
+    "group": "3ba7f66c6565d9db0c9e2ce56146739e300b19d81d40a37b450793a22eed2adf",
+    "id": "mbpp-741",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "utility": 0.41
+      },
+      "cheap": {
+        "correct": 0.5,
+        "cost": 0.105,
+        "defer": 0.5,
+        "utility": 0.395,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.5,
+        "cost": 0.09,
+        "defer": 0.5,
+        "utility": 0.41,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.5,
+        "cost": 0.105,
+        "defer": 0.5,
+        "utility": 0.395,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.5,
+        "cost": 0.105,
+        "defer": 0.5,
+        "utility": 0.395,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.5,
+        "cost": 0.09,
+        "defer": 0.5,
+        "utility": 0.41,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.5,
+        "cost": 0.1,
+        "defer": 0.5,
+        "utility": 0.4,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 4
+  },
+  {
+    "compact_seconds": 4.728999999770167e-05,
+    "compact_states": 7,
+    "full_seconds": 0.0004040370000097937,
+    "group": "549a223706d5baa6c3bc4514ad3cf9dda63a158e867bc38628ad4526b3717968",
+    "id": "mbpp-556",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          3,
+          0,
+          1
+        ],
+        "utility": 0.7733333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06866666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7646666666666667,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 5.956799998330098e-05,
+    "compact_states": 8,
+    "full_seconds": 0.00026641400000926296,
+    "group": "a40318052579c5e3fb92cc75c20b4cb2d8881daab2926348b9900d2cdf5d8da3",
+    "id": "mbpp-589",
+    "merged": 3,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.2733333333333333
+      },
+      "cheap": {
+        "correct": 0.3333333333333333,
+        "cost": 0.1,
+        "defer": 0.6666666666666666,
+        "utility": 0.23333333333333334,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.3333333333333333,
+        "cost": 0.1,
+        "defer": 0.6666666666666666,
+        "utility": 0.23333333333333334,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.3333333333333333,
+        "cost": 0.06,
+        "defer": 0.6666666666666666,
+        "utility": 0.2733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.3333333333333333,
+        "cost": 0.092,
+        "defer": 0.6666666666666666,
+        "utility": 0.24133333333333334,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 6.938199999240169e-05,
+    "compact_states": 9,
+    "full_seconds": 0.0004233049999982086,
+    "group": "48237a38e6f41968eb81e78431cf434f3015b95515137162c1c07e8c5d785c82",
+    "id": "mbpp-594",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "utility": 0.44
+      },
+      "cheap": {
+        "correct": 0.5,
+        "cost": 0.06,
+        "defer": 0.5,
+        "utility": 0.44,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.5,
+        "cost": 0.06,
+        "defer": 0.5,
+        "utility": 0.44,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.5,
+        "cost": 0.07,
+        "defer": 0.5,
+        "utility": 0.43,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.5,
+        "cost": 0.06,
+        "defer": 0.5,
+        "utility": 0.44,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.5,
+        "cost": 0.06,
+        "defer": 0.5,
+        "utility": 0.44,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.5,
+        "cost": 0.07044444444444445,
+        "defer": 0.5,
+        "utility": 0.4295555555555556,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.0001432709999846793,
+    "compact_states": 16,
+    "full_seconds": 0.000728785999996262,
+    "group": "6ae900b9bbe209747081f6ad29cdf9daa2ca6d9a5e7122be44a4824aabcab68a",
+    "id": "mbpp-286",
+    "merged": 15,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.74
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09916666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7341666666666666,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 4.8141000007717594e-05,
+    "compact_states": 7,
+    "full_seconds": 0.001063889999983303,
+    "group": "5fae3d1e18a0dbda3d40dba719e1f37ef79633301bc92d095bc9457e4acd68f4",
+    "id": "mbpp-57",
+    "merged": 5,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7733333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.00010357299998986491,
+    "compact_states": 3,
+    "full_seconds": 0.00014825900001369519,
+    "group": "20cccc4f1774027dc6c4344f91ea43e27bdf3e367e1edfb913ca6e0c4dac4fd7",
+    "id": "mbpp-113",
+    "merged": 5,
+    "metrics": {
+      "best_open_loop": {
+        "order": [],
+        "utility": 0.0
+      },
+      "cheap": {
+        "correct": 0.0,
+        "cost": 0.06,
+        "defer": 1.0,
+        "utility": -0.06,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.0,
+        "cost": 0.06,
+        "defer": 1.0,
+        "utility": -0.06,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.0,
+        "cost": 0.06,
+        "defer": 1.0,
+        "utility": -0.06,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.0,
+        "cost": 0.06,
+        "defer": 1.0,
+        "utility": -0.06,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 4.3374000000540036e-05,
+    "compact_states": 5,
+    "full_seconds": 0.0004079320000016651,
+    "group": "bd0bc133df133439699e9bfec60a4ded0751ce0d4002fd9ed4511f5cac85df08",
+    "id": "mbpp-104",
+    "merged": 3,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "utility": 0.66
+      },
+      "cheap": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.75,
+        "cost": 0.1,
+        "defer": 0.25,
+        "utility": 0.65,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.75,
+        "cost": 0.11475,
+        "defer": 0.25,
+        "utility": 0.63525,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 2,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 4
+  },
+  {
+    "compact_seconds": 6.644800001254225e-05,
+    "compact_states": 8,
+    "full_seconds": 0.00041274000000157685,
+    "group": "bd2ac68908882b75a47be30890ea6c0ad1c21443e1aeaa14c8b431c290f6389b",
+    "id": "mbpp-72",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.11666666666666667
+      },
+      "cheap": {
+        "correct": 0.16666666666666666,
+        "cost": 0.09166666666666666,
+        "defer": 0.8333333333333334,
+        "utility": 0.075,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.16666666666666666,
+        "cost": 0.075,
+        "defer": 0.8333333333333334,
+        "utility": 0.09166666666666666,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.16666666666666666,
+        "cost": 0.09166666666666666,
+        "defer": 0.8333333333333334,
+        "utility": 0.075,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.16666666666666666,
+        "cost": 0.05,
+        "defer": 0.8333333333333334,
+        "utility": 0.11666666666666667,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.16666666666666666,
+        "cost": 0.05,
+        "defer": 0.8333333333333334,
+        "utility": 0.11666666666666667,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.16666666666666666,
+        "cost": 0.08611111111111111,
+        "defer": 0.8333333333333334,
+        "utility": 0.08055555555555556,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 6.740999998555708e-05,
+    "compact_states": 8,
+    "full_seconds": 0.0002701989999991383,
+    "group": "1576ba75956565ba5d16918b0687e9039530f36d545e213e87899994447ce10c",
+    "id": "mbpp-464",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          3,
+          0,
+          1
+        ],
+        "utility": 0.1
+      },
+      "cheap": {
+        "correct": 0.2,
+        "cost": 0.14,
+        "defer": 0.8,
+        "utility": 0.06,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.2,
+        "cost": 0.14,
+        "defer": 0.8,
+        "utility": 0.06,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.2,
+        "cost": 0.14,
+        "defer": 0.8,
+        "utility": 0.06,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.2,
+        "cost": 0.1,
+        "defer": 0.8,
+        "utility": 0.1,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.2,
+        "cost": 0.1,
+        "defer": 0.8,
+        "utility": 0.1,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.2,
+        "cost": 0.14666666666666667,
+        "defer": 0.8,
+        "utility": 0.05333333333333334,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 5
+  },
+  {
+    "compact_seconds": 0.0003100380000091718,
+    "compact_states": 29,
+    "full_seconds": 0.0007350550000069234,
+    "group": "17d8f46b2a86ffabb6ee524280490b308b48fcd858d0a70cb468df780e1ba556",
+    "id": "mbpp-455",
+    "merged": 0,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          3,
+          0,
+          4
+        ],
+        "utility": 0.39
+      },
+      "cheap": {
+        "correct": 0.6666666666666666,
+        "cost": 0.16,
+        "defer": 0.3333333333333333,
+        "utility": 0.5066666666666667,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.6666666666666666,
+        "cost": 0.14,
+        "defer": 0.3333333333333333,
+        "utility": 0.5266666666666666,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.6666666666666666,
+        "cost": 0.16,
+        "defer": 0.3333333333333333,
+        "utility": 0.5066666666666667,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.5,
+        "cost": 0.15,
+        "defer": 0.5,
+        "utility": 0.35,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.6666666666666666,
+        "cost": 0.14,
+        "defer": 0.3333333333333333,
+        "utility": 0.5266666666666666,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.5277777777777778,
+        "cost": 0.14833333333333334,
+        "defer": 0.4722222222222222,
+        "utility": 0.3794444444444444,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 6.48460000149953e-05,
+    "compact_states": 8,
+    "full_seconds": 0.0002717010000026221,
+    "group": "eec0cbe6a0b1953b36c6d63123a1273fd486211b3dc954c2550b752560f2347f",
+    "id": "mbpp-75",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "utility": 0.52
+      },
+      "cheap": {
+        "correct": 0.6,
+        "cost": 0.118,
+        "defer": 0.4,
+        "utility": 0.482,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.6,
+        "cost": 0.08,
+        "defer": 0.4,
+        "utility": 0.52,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.6,
+        "cost": 0.128,
+        "defer": 0.4,
+        "utility": 0.472,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.6,
+        "cost": 0.08,
+        "defer": 0.4,
+        "utility": 0.52,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.6,
+        "cost": 0.08,
+        "defer": 0.4,
+        "utility": 0.52,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.6,
+        "cost": 0.11666666666666667,
+        "defer": 0.4,
+        "utility": 0.48333333333333334,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 5
+  },
+  {
+    "compact_seconds": 7.35379999809993e-05,
+    "compact_states": 9,
+    "full_seconds": 0.0002408560000048965,
+    "group": "3e2543668285cc79abf4c237762e9994beb35485005f952ef7daa41a00caea22",
+    "id": "mbpp-407",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          5
+        ],
+        "utility": 0.66
+      },
+      "cheap": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.75,
+        "cost": 0.09,
+        "defer": 0.25,
+        "utility": 0.66,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 4
+  },
+  {
+    "compact_seconds": 0.0001261069999998199,
+    "compact_states": 15,
+    "full_seconds": 0.0005736569999896801,
+    "group": "81f6534fef9062d4740d2bc3b6d15ee8122f807e9e64977f1b6129b6c4edf146",
+    "id": "mbpp-250",
+    "merged": 12,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          5,
+          0,
+          1
+        ],
+        "utility": 0.7633333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09527777777777778,
+        "defer": 0.16666666666666666,
+        "utility": 0.7380555555555556,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.00011491899999782618,
+    "compact_states": 15,
+    "full_seconds": 0.0006544860000019526,
+    "group": "87c5b5ee41438a122019123bebb92ed22a5c198824007b98a561744f36594c1b",
+    "id": "mbpp-301",
+    "merged": 10,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.74
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.10305555555555555,
+        "defer": 0.16666666666666666,
+        "utility": 0.7302777777777778,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 5.311800001095435e-05,
+    "compact_states": 6,
+    "full_seconds": 0.0002548660000059044,
+    "group": "1b232c13513de1773f1c8655da01639961137af708f1923cfa8816282c04e1eb",
+    "id": "mbpp-616",
+    "merged": 5,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.73
+      },
+      "cheap": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 5
+  },
+  {
+    "compact_seconds": 7.553099999313417e-05,
+    "compact_states": 10,
+    "full_seconds": 0.0003955340000061369,
+    "group": "6585a7105f26d7e5d86d8ba3d45e95f4b31595dc31e5365d3326eb281040b47b",
+    "id": "mbpp-622",
+    "merged": 8,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          4,
+          0,
+          1
+        ],
+        "utility": 0.7633333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.09333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.74,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.081,
+        "defer": 0.16666666666666666,
+        "utility": 0.7523333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 5.082499998820822e-05,
+    "compact_states": 7,
+    "full_seconds": 0.0005495110000026671,
+    "group": "0e7a22481d2c3f7a454d189b3e82c07fc9ca45391f2f86861042ccf0a122c23a",
+    "id": "mbpp-435",
+    "merged": 2,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7833333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06111111111111111,
+        "defer": 0.16666666666666666,
+        "utility": 0.7722222222222223,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 3,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 4.7569999992447265e-05,
+    "compact_states": 7,
+    "full_seconds": 0.00039558399998895766,
+    "group": "ffb1949f47b96921fdc9df3e92eb240616b0c4143ef6c4de80e31d37f94d005d",
+    "id": "mbpp-644",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7633333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07388888888888889,
+        "defer": 0.16666666666666666,
+        "utility": 0.7594444444444445,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 9.908600000585466e-05,
+    "compact_states": 7,
+    "full_seconds": 0.0006190839999931086,
+    "group": "fa20490dd7e5240dee95bd85f725d25e06bdff293ba66685c46e756c1eb3f60d",
+    "id": "mbpp-726",
+    "merged": 5,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "utility": 0.7733333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.07,
+        "defer": 0.16666666666666666,
+        "utility": 0.7633333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.065,
+        "defer": 0.16666666666666666,
+        "utility": 0.7683333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.00038878400002317903,
+    "compact_states": 27,
+    "full_seconds": 0.0015267240000014226,
+    "group": "42d50d5b65ed7274228e556c85b5dedfa1ce1658049a2cad6904fa959d26f471",
+    "id": "mbpp-747",
+    "merged": 20,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          3,
+          0,
+          1
+        ],
+        "utility": 0.7166666666666667
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.15166666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.6816666666666666,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7166666666666667,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.15166666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.6816666666666666,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7166666666666667,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11666666666666667,
+        "defer": 0.16666666666666666,
+        "utility": 0.7166666666666667,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8277777777777777,
+        "cost": 0.1438888888888889,
+        "defer": 0.17222222222222222,
+        "utility": 0.6838888888888889,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 5.4180000006454065e-05,
+    "compact_states": 7,
+    "full_seconds": 0.0005942870000126277,
+    "group": "bba656d31d0051224517d59526b9d9696a802e223d32693fc4fb6655bac4662c",
+    "id": "mbpp-59",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7833333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05277777777777778,
+        "defer": 0.16666666666666666,
+        "utility": 0.7805555555555556,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 4.398499999069827e-05,
+    "compact_states": 6,
+    "full_seconds": 0.0003514889999962634,
+    "group": "789ef9c66351691d11e705407d7ffe0cea903fe33a8851b30d542be4f821912c",
+    "id": "mbpp-261",
+    "merged": 5,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.73
+      },
+      "cheap": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8,
+        "cost": 0.07,
+        "defer": 0.2,
+        "utility": 0.73,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 5
+  },
+  {
+    "compact_seconds": 0.0001319449999925837,
+    "compact_states": 17,
+    "full_seconds": 0.000657470999982479,
+    "group": "6d77f27da814c474fddb4292364cd5c47158e15111ae3773c3fbc6e17222896d",
+    "id": "mbpp-247",
+    "merged": 5,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "utility": 0.7533333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11,
+        "defer": 0.16666666666666666,
+        "utility": 0.7233333333333334,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.11,
+        "defer": 0.16666666666666666,
+        "utility": 0.7233333333333334,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.08,
+        "defer": 0.16666666666666666,
+        "utility": 0.7533333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.095,
+        "defer": 0.16666666666666666,
+        "utility": 0.7383333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 5.140600001141138e-05,
+    "compact_states": 7,
+    "full_seconds": 0.0005067179999969085,
+    "group": "bba62fc41a938f4b9c0b6aea3d32ae79d6bf6320ba1c9222bd5a8c8488bd0663",
+    "id": "mbpp-599",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7833333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05,
+        "defer": 0.16666666666666666,
+        "utility": 0.7833333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.05555555555555555,
+        "defer": 0.16666666666666666,
+        "utility": 0.7777777777777778,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.00011064399998872432,
+    "compact_states": 9,
+    "full_seconds": 0.0006723429999908603,
+    "group": "9c39b42d3bc3621efb89810d8a2f95b6d7e7ac21f8122aad2a85e5798cfa27c2",
+    "id": "mbpp-598",
+    "merged": 12,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.38
+      },
+      "cheap": {
+        "correct": 0.5,
+        "cost": 0.12,
+        "defer": 0.5,
+        "utility": 0.38,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.5,
+        "cost": 0.12,
+        "defer": 0.5,
+        "utility": 0.38,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.5,
+        "cost": 0.12,
+        "defer": 0.5,
+        "utility": 0.38,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.5,
+        "cost": 0.12,
+        "defer": 0.5,
+        "utility": 0.38,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.5,
+        "cost": 0.12,
+        "defer": 0.5,
+        "utility": 0.38,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 0,
+    "queries": 6,
+    "synergy": true,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 0.00013798399999132016,
+    "compact_states": 7,
+    "full_seconds": 0.0009339789999955883,
+    "group": "30be8d389ba27a4c2fd7775a352fbafd2feb89e00199a07fe13d65bda8c72e41",
+    "id": "mbpp-86",
+    "merged": 2,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7733333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.074,
+        "defer": 0.16666666666666666,
+        "utility": 0.7593333333333333,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 3,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  },
+  {
+    "compact_seconds": 5.297800001358155e-05,
+    "compact_states": 7,
+    "full_seconds": 0.0007498169999848869,
+    "group": "883d8b59b27d98bdf0ceaace66f3b4da9fa19538e4be9b6a7c3211d0d62d09f4",
+    "id": "mbpp-437",
+    "merged": 4,
+    "metrics": {
+      "best_open_loop": {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "utility": 0.7733333333333333
+      },
+      "cheap": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06,
+        "defer": 0.16666666666666666,
+        "utility": 0.7733333333333333,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.8333333333333334,
+        "cost": 0.06333333333333334,
+        "defer": 0.16666666666666666,
+        "utility": 0.77,
+        "wrong": 0.0
+      }
+    },
+    "pruned": 1,
+    "queries": 6,
+    "synergy": false,
+    "worlds": 6
+  }
+]

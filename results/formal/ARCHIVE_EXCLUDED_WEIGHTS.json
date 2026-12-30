@@ -1,0 +1,14 @@
+{
+  "olmo-hybrid-7b/seed-17/attempt-1798381473221000907/imitation/adapter/adapter_model.safetensors": "f87ad83a252e61e60bbef5f43ef1a51dca08b6882bc0dc8119b8f9ebced3e1a9",
+  "olmo-hybrid-7b/seed-17/attempt-1798381473221000907/regret/adapter/adapter_model.safetensors": "5f57ba30e40e6a938838a641ac5ac122dfd815617faf6b573255a8bece39d6d3",
+  "olmo-hybrid-7b/seed-29/attempt-1798385404112053771/imitation/adapter/adapter_model.safetensors": "5047ea5820147e7d3579b15027e0b2f939c0349da7382e63893518e7a3bd21f6",
+  "olmo-hybrid-7b/seed-29/attempt-1798385404112053771/regret/adapter/adapter_model.safetensors": "c7fb25a8865a9cb2688356c6999ef375b076d49312738fe48f512fe51a6cea8c",
+  "olmo-hybrid-7b/seed-43/attempt-1798389307884865115/imitation/adapter/adapter_model.safetensors": "3391ae3af2e197446562d1cfe063b484f12e82933f9598cc5219eb7672933a6f",
+  "olmo-hybrid-7b/seed-43/attempt-1798389307884865115/regret/adapter/adapter_model.safetensors": "cdea56ba80b71d8f75f401fb185961e06c40e797d7d05df40636d23ec30cd568",
+  "qwen25-coder-7b/seed-17/attempt-1798393325976383400/imitation/adapter/adapter_model.safetensors": "ed39ea1fb48d8fd1925b2a184e2129d73aab41f57fae500ec89063a35573b0d8",
+  "qwen25-coder-7b/seed-17/attempt-1798393325976383400/regret/adapter/adapter_model.safetensors": "3ef63e84c28dc4748bee198b4920a20dba3fa4d9991d1983de16cb8eb6998b4d",
+  "qwen25-coder-7b/seed-29/attempt-1798394055458912807/imitation/adapter/adapter_model.safetensors": "7c8d1b817efc7b5dd7726bf9b82bfc00389f5366af8261c8ab047384683ce7af",
+  "qwen25-coder-7b/seed-29/attempt-1798394055458912807/regret/adapter/adapter_model.safetensors": "c641cedeea9ea17af8919c78b01aab46e0a315e622dd1590016cb95cc6fa27d1",
+  "qwen25-coder-7b/seed-43/attempt-1798394770961791012/imitation/adapter/adapter_model.safetensors": "b12885892dcb31a34d5815bc0e07b13a74d3a76e0c0b70d3f2ee437cc2fa7877",
+  "qwen25-coder-7b/seed-43/attempt-1798394770961791012/regret/adapter/adapter_model.safetensors": "e43577e409fdb3486de5de627b6ee34b2c630f032bc2a7460b5a89b6c2d2d62f"
+}

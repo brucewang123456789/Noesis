@@ -1,0 +1,40 @@
+<unknown>:4: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\A'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:4: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\w'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\d'
+<unknown>:2: SyntaxWarning: invalid escape sequence '\.'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\W'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\*'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\W'
+<unknown>:3: SyntaxWarning: invalid escape sequence '\W'
+<unknown>:15: SyntaxWarning: invalid escape sequence '\s'
+FRESH_CANDIDATE_SOURCES 474
+FRESH_BUILD 32 eligible 14
+<unknown>:4: SyntaxWarning: invalid escape sequence '\A'
+FRESH_BUILD 64 eligible 32
+FRESH_BUILD 96 eligible 54
+<unknown>:3: SyntaxWarning: invalid escape sequence '\d'
+FRESH_BUILD 128 eligible 73
+FRESH_BUILD 160 eligible 93
+FRESH_BUILD 192 eligible 108
+FRESH_BUILD 224 eligible 127
+FRESH_BUILD 256 eligible 143
+EXACT_FRESH_LABELS 8
+EXACT_FRESH_LABELS 16
+EXACT_FRESH_LABELS 24
+EXACT_FRESH_LABELS 32
+EXACT_FRESH_LABELS 40
+EXACT_FRESH_LABELS 48
+EXACT_FRESH_LABELS 56
+EXACT_FRESH_LABELS 64
+FORMAL_FRESH_PANEL_READY 64 1116

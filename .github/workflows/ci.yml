@@ -1,0 +1,48 @@
+name: Evidence-Guided Post-Training with Runtime Verification validation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: bash run.sh check
+  cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y libseccomp2
+      - run: pip install ".[cpu]"
+      - run: bash run.sh cpu --live
+  model-cpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
+      - run: pip install ".[model]"
+      - run: python -B tests/evidence_value_model_cpu.py
+  formal-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -B tests/test_formal.py
+      - run: python -B tests/test_formal_pipeline_fixture.py
+      - run: python -B tests/test_evidence_archive_integrity.py
+      - run: python -B tools/verify_formal_evidence.py
+      - run: python -B tools/verify_paper_results.py

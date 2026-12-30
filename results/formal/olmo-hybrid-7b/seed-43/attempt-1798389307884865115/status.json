@@ -1,0 +1,87 @@
+{
+  "formal_started": true,
+  "live_audits": {
+    "base": {
+      "episodes": 144,
+      "queries": 367,
+      "verified": 80,
+      "wrong": 0
+    },
+    "imitation": {
+      "episodes": 144,
+      "queries": 372,
+      "verified": 85,
+      "wrong": 0
+    },
+    "regret": {
+      "episodes": 144,
+      "queries": 364,
+      "verified": 86,
+      "wrong": 0
+    }
+  },
+  "matched": true,
+  "metrics": {
+    "base": {
+      "expected": {
+        "correct": 0.34810771022586967,
+        "cost": 0.2416903596158583,
+        "defer": 0.6518922884644578,
+        "utility": 0.10641735061001154,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.37573784722222214,
+        "cost": 0.20704687500000002,
+        "defer": 0.6242621527777779,
+        "utility": 0.16869097222222224,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.1171875,
+      "mean_regret": 0.1111043507788773,
+      "n": 64
+    },
+    "imitation": {
+      "expected": {
+        "correct": 0.37273482267256536,
+        "cost": 0.25739364658414216,
+        "defer": 0.6272651728527207,
+        "utility": 0.11534117608842319,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.40086805555555544,
+        "cost": 0.22625520833333337,
+        "defer": 0.5991319444444445,
+        "utility": 0.17461284722222226,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.125,
+      "mean_regret": 0.10218052530046567,
+      "n": 64
+    },
+    "regret": {
+      "expected": {
+        "correct": 0.3843705076096528,
+        "cost": 0.22888304045124175,
+        "defer": 0.6156295002208512,
+        "utility": 0.15548746715841108,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.3827256944444443,
+        "cost": 0.21034982638888894,
+        "defer": 0.6172743055555556,
+        "utility": 0.17237586805555558,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.22265625,
+      "mean_regret": 0.06203423423047784,
+      "n": 64
+    }
+  },
+  "model": "olmo-hybrid-7b",
+  "seed": 43,
+  "status": "FORMAL_RUN_COMPLETE",
+  "study_stage": "formal"
+}

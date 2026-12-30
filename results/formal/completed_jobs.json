@@ -1,0 +1,32 @@
+[
+  {
+    "model": "olmo-hybrid-7b",
+    "path": "olmo-hybrid-7b/seed-17/attempt-1798381473221000907",
+    "seed": 17
+  },
+  {
+    "model": "olmo-hybrid-7b",
+    "path": "olmo-hybrid-7b/seed-29/attempt-1798385404112053771",
+    "seed": 29
+  },
+  {
+    "model": "olmo-hybrid-7b",
+    "path": "olmo-hybrid-7b/seed-43/attempt-1798389307884865115",
+    "seed": 43
+  },
+  {
+    "model": "qwen25-coder-7b",
+    "path": "qwen25-coder-7b/seed-17/attempt-1798393325976383400",
+    "seed": 17
+  },
+  {
+    "model": "qwen25-coder-7b",
+    "path": "qwen25-coder-7b/seed-29/attempt-1798394055458912807",
+    "seed": 29
+  },
+  {
+    "model": "qwen25-coder-7b",
+    "path": "qwen25-coder-7b/seed-43/attempt-1798394770961791012",
+    "seed": 43
+  }
+]

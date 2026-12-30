@@ -1,0 +1,4 @@
+Evidence-Guided Post-Training with Runtime Verification. Independent research implementation.
+Built against public PyTorch, Transformers and PEFT interfaces.
+These third-party frameworks and base weights are not included.
+MBPP-derived data is attributed separately in DATA_LICENSE.md.

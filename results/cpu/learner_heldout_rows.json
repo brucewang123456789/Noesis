@@ -1,0 +1,698 @@
+[
+  {
+    "id": "mbpp-247+mbpp-641",
+    "max_error": 0.29407004820533567,
+    "metrics": {
+      "learned": {
+        "correct": 0.6944444444444444,
+        "cost": 0.2677777777777778,
+        "defer": 0.3055555555555556,
+        "utility": 0.4266666666666667,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.6944444444444444,
+        "cost": 0.2677777777777778,
+        "defer": 0.3055555555555556,
+        "utility": 0.4266666666666667,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.6944444444444444,
+        "cost": 0.4066666666666667,
+        "defer": 0.3055555555555556,
+        "utility": 0.2877777777777778,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-223+mbpp-165",
+    "max_error": 0.2239758728743441,
+    "metrics": {
+      "learned": {
+        "correct": 0.0,
+        "cost": 0.06,
+        "defer": 1.0,
+        "utility": -0.06,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.06
+  },
+  {
+    "id": "mbpp-599+mbpp-556",
+    "max_error": 0.2940700482053357,
+    "metrics": {
+      "learned": {
+        "correct": 0.6944444444444444,
+        "cost": 0.2916666666666667,
+        "defer": 0.3055555555555556,
+        "utility": 0.4027777777777778,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.6944444444444444,
+        "cost": 0.2683333333333333,
+        "defer": 0.3055555555555556,
+        "utility": 0.4261111111111111,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.6944444444444444,
+        "cost": 0.2916666666666667,
+        "defer": 0.3055555555555556,
+        "utility": 0.4027777777777778,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.023333333333333317
+  },
+  {
+    "id": "mbpp-113+mbpp-59",
+    "max_error": 0.17598533451519716,
+    "metrics": {
+      "learned": {
+        "correct": 0.0,
+        "cost": 0.05,
+        "defer": 1.0,
+        "utility": -0.05,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.05
+  },
+  {
+    "id": "mbpp-66+mbpp-266",
+    "max_error": 0.23543122303645708,
+    "metrics": {
+      "learned": {
+        "correct": 0.6944444444444444,
+        "cost": 0.29833333333333334,
+        "defer": 0.3055555555555556,
+        "utility": 0.39611111111111114,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.6944444444444444,
+        "cost": 0.29833333333333334,
+        "defer": 0.3055555555555556,
+        "utility": 0.39611111111111114,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.6944444444444444,
+        "cost": 0.43666666666666665,
+        "defer": 0.3055555555555556,
+        "utility": 0.2577777777777778,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-617+mbpp-605",
+    "max_error": 0.09820313286717464,
+    "metrics": {
+      "learned": {
+        "correct": 0.1111111111111111,
+        "cost": 0.09333333333333334,
+        "defer": 0.8888888888888888,
+        "utility": 0.017777777777777778,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.1111111111111111,
+        "cost": 0.09333333333333334,
+        "defer": 0.8888888888888888,
+        "utility": 0.017777777777777778,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-554+mbpp-286",
+    "max_error": 0.22797169275974696,
+    "metrics": {
+      "learned": {
+        "correct": 0.5833333333333334,
+        "cost": 0.2275,
+        "defer": 0.4166666666666667,
+        "utility": 0.35583333333333333,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.6944444444444444,
+        "cost": 0.29583333333333334,
+        "defer": 0.3055555555555556,
+        "utility": 0.39861111111111114,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.5833333333333334,
+        "cost": 0.2275,
+        "defer": 0.4166666666666667,
+        "utility": 0.35583333333333333,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.0427777777777778
+  },
+  {
+    "id": "mbpp-74+mbpp-162",
+    "max_error": 0.20426100011114295,
+    "metrics": {
+      "learned": {
+        "correct": 0.0,
+        "cost": 0.05,
+        "defer": 1.0,
+        "utility": -0.05,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.25,
+        "cost": 0.10333333333333333,
+        "defer": 0.75,
+        "utility": 0.14666666666666667,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.19666666666666666
+  },
+  {
+    "id": "mbpp-472+mbpp-104",
+    "max_error": 0.3701491911086501,
+    "metrics": {
+      "learned": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.5625,
+        "cost": 0.3825,
+        "defer": 0.4375,
+        "utility": 0.18,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.18
+  },
+  {
+    "id": "mbpp-301+mbpp-464",
+    "max_error": 0.0805267362248178,
+    "metrics": {
+      "learned": {
+        "correct": 0.13333333333333333,
+        "cost": 0.14366666666666666,
+        "defer": 0.8666666666666667,
+        "utility": -0.010333333333333333,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.16666666666666666,
+        "cost": 0.12566666666666668,
+        "defer": 0.8333333333333334,
+        "utility": 0.041,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.051333333333333335
+  },
+  {
+    "id": "mbpp-119+mbpp-747",
+    "max_error": 0.23006346356277588,
+    "metrics": {
+      "learned": {
+        "correct": 0.625,
+        "cost": 0.2945833333333333,
+        "defer": 0.375,
+        "utility": 0.3304166666666667,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.625,
+        "cost": 0.2945833333333333,
+        "defer": 0.375,
+        "utility": 0.3304166666666667,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.25,
+        "cost": 0.18333333333333332,
+        "defer": 0.75,
+        "utility": 0.06666666666666667,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-135+mbpp-72",
+    "max_error": 0.151552698324001,
+    "metrics": {
+      "learned": {
+        "correct": 0.1388888888888889,
+        "cost": 0.07777777777777778,
+        "defer": 0.8611111111111112,
+        "utility": 0.06111111111111111,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.1388888888888889,
+        "cost": 0.07777777777777778,
+        "defer": 0.8611111111111112,
+        "utility": 0.06111111111111111,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.1388888888888889,
+        "cost": 0.07777777777777778,
+        "defer": 0.8611111111111112,
+        "utility": 0.06111111111111111,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-250+mbpp-589",
+    "max_error": 0.17995936391146006,
+    "metrics": {
+      "learned": {
+        "correct": 0.2777777777777778,
+        "cost": 0.10277777777777777,
+        "defer": 0.7222222222222222,
+        "utility": 0.175,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.2777777777777778,
+        "cost": 0.10277777777777777,
+        "defer": 0.7222222222222222,
+        "utility": 0.175,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.2777777777777778,
+        "cost": 0.10277777777777777,
+        "defer": 0.7222222222222222,
+        "utility": 0.175,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-629+mbpp-57",
+    "max_error": 0.2370295738204897,
+    "metrics": {
+      "learned": {
+        "correct": 0.6944444444444444,
+        "cost": 0.23333333333333334,
+        "defer": 0.3055555555555556,
+        "utility": 0.46111111111111114,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.6944444444444444,
+        "cost": 0.23333333333333334,
+        "defer": 0.3055555555555556,
+        "utility": 0.46111111111111114,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.6944444444444444,
+        "cost": 0.23333333333333334,
+        "defer": 0.3055555555555556,
+        "utility": 0.46111111111111114,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-75+mbpp-622",
+    "max_error": 0.21367665460918675,
+    "metrics": {
+      "learned": {
+        "correct": 0.5,
+        "cost": 0.286,
+        "defer": 0.5,
+        "utility": 0.214,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.5,
+        "cost": 0.2713333333333333,
+        "defer": 0.5,
+        "utility": 0.22866666666666666,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.5,
+        "cost": 0.286,
+        "defer": 0.5,
+        "utility": 0.214,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.014666666666666661
+  },
+  {
+    "id": "mbpp-802+mbpp-69",
+    "max_error": 0.18437548636753676,
+    "metrics": {
+      "learned": {
+        "correct": 0.0,
+        "cost": 0.06,
+        "defer": 1.0,
+        "utility": -0.06,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.16666666666666666,
+        "cost": 0.15,
+        "defer": 0.8333333333333334,
+        "utility": 0.016666666666666666,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.07666666666666666
+  },
+  {
+    "id": "mbpp-86+mbpp-594",
+    "max_error": 0.10559085524391906,
+    "metrics": {
+      "learned": {
+        "correct": 0.4166666666666667,
+        "cost": 0.17666666666666667,
+        "defer": 0.5833333333333334,
+        "utility": 0.24,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.4166666666666667,
+        "cost": 0.17666666666666667,
+        "defer": 0.5833333333333334,
+        "utility": 0.24,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.4166666666666667,
+        "cost": 0.3,
+        "defer": 0.5833333333333334,
+        "utility": 0.11666666666666667,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-448+mbpp-726",
+    "max_error": 0.2064788718456652,
+    "metrics": {
+      "learned": {
+        "correct": 0.6944444444444444,
+        "cost": 0.33,
+        "defer": 0.3055555555555556,
+        "utility": 0.36444444444444446,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.6944444444444444,
+        "cost": 0.33,
+        "defer": 0.3055555555555556,
+        "utility": 0.36444444444444446,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.6944444444444444,
+        "cost": 0.35,
+        "defer": 0.3055555555555556,
+        "utility": 0.34444444444444444,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-437+mbpp-644",
+    "max_error": 0.3881600421635008,
+    "metrics": {
+      "learned": {
+        "correct": 0.6944444444444444,
+        "cost": 0.13833333333333334,
+        "defer": 0.3055555555555556,
+        "utility": 0.5561111111111111,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.6944444444444444,
+        "cost": 0.13666666666666666,
+        "defer": 0.3055555555555556,
+        "utility": 0.5577777777777778,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.6944444444444444,
+        "cost": 0.13833333333333334,
+        "defer": 0.3055555555555556,
+        "utility": 0.5561111111111111,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.0016666666666667052
+  },
+  {
+    "id": "mbpp-567+mbpp-616",
+    "max_error": 0.1888934613765557,
+    "metrics": {
+      "learned": {
+        "correct": 0.2,
+        "cost": 0.098,
+        "defer": 0.8,
+        "utility": 0.102,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.2,
+        "cost": 0.098,
+        "defer": 0.8,
+        "utility": 0.102,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.2,
+        "cost": 0.098,
+        "defer": 0.8,
+        "utility": 0.102,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-598+mbpp-741",
+    "max_error": 0.05960575595596705,
+    "metrics": {
+      "learned": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.125,
+        "cost": 0.09,
+        "defer": 0.875,
+        "utility": 0.035,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": false,
+    "regret": 0.035
+  },
+  {
+    "id": "mbpp-435+mbpp-455",
+    "max_error": 0.14726454927793045,
+    "metrics": {
+      "learned": {
+        "correct": 0.2777777777777778,
+        "cost": 0.15861111111111112,
+        "defer": 0.7222222222222222,
+        "utility": 0.11916666666666667,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.2777777777777778,
+        "cost": 0.15861111111111112,
+        "defer": 0.7222222222222222,
+        "utility": 0.11916666666666667,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.2777777777777778,
+        "cost": 0.15861111111111112,
+        "defer": 0.7222222222222222,
+        "utility": 0.11916666666666667,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-127+mbpp-261",
+    "max_error": 0.09850425481914034,
+    "metrics": {
+      "learned": {
+        "correct": 0.26666666666666666,
+        "cost": 0.14866666666666667,
+        "defer": 0.7333333333333333,
+        "utility": 0.118,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.26666666666666666,
+        "cost": 0.14866666666666667,
+        "defer": 0.7333333333333333,
+        "utility": 0.118,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.26666666666666666,
+        "cost": 0.14866666666666667,
+        "defer": 0.7333333333333333,
+        "utility": 0.118,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  },
+  {
+    "id": "mbpp-438+mbpp-407",
+    "max_error": 0.143256067155406,
+    "metrics": {
+      "learned": {
+        "correct": 0.4583333333333333,
+        "cost": 0.3466666666666667,
+        "defer": 0.5416666666666666,
+        "utility": 0.11166666666666666,
+        "wrong": 0.0
+      },
+      "oracle": {
+        "correct": 0.4583333333333333,
+        "cost": 0.3466666666666667,
+        "defer": 0.5416666666666666,
+        "utility": 0.11166666666666666,
+        "wrong": 0.0
+      },
+      "truncated": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "query_match": true,
+    "regret": 0.0
+  }
+]

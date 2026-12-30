@@ -1,0 +1,15 @@
+{
+  "files": {
+    "README.md": "f9b0ba7d7022b6f23604f93750c38cbcb191efaf67da4aa53550ba60ff544e68",
+    "chat_template.jinja": "a3d6a7ad3fde8e26fa9953d80ac30682f7d56ac1d03f3428910a4239a4e23bef",
+    "config.json": "a14d7d23675ad129225d132f7f0e3a3b2a485aa281a4c91ac643465de62f36a0",
+    "merges.txt": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+    "model.safetensors": "68c7ee48418b08335789f3488ac3150b4043cfe2356bf9c70c9cecd5358fa2a3",
+    "special_tokens_map.json": "4cb2b52960bababa8ec27153831e405ef7811e3fad1226106e09c28e715cfb21",
+    "tokenizer.json": "7738a25c46a6043a0e2e605138851baa450269ce9d800af6ca9bf6192e45510c",
+    "tokenizer_config.json": "2650f83185864dd48845c226b06d35961af1b6c0bea883ee022e317b13fa9d7d",
+    "vocab.json": "d8eb44d0d51f5e39c9b14825ca8bd10a2500f99c438ca81d4462f0263acd3b53"
+  },
+  "model": "olmo-hybrid-7b",
+  "revision": "15ec262d91de5a2729e445a1c190c17573239a8a"
+}

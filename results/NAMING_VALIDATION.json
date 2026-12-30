@@ -1,0 +1,21 @@
+{
+  "study_name": "Evidence-Guided Post-Training with Runtime Verification",
+  "scope": "Naming-only revision; no change to scientific logic, original results or runtime infrastructure.",
+  "previous_release_sha256": "5959557c6fe225983aa488f9ad895c873e18e901e03a44c93e94f5aab8b34aa5",
+  "changed_files": [
+    ".github/workflows/ci.yml",
+    "NOTICE",
+    "README.md",
+    "README_ZH.md",
+    "pyproject.toml",
+    "results/INFRASTRUCTURE_INTEGRATION.md",
+    "results/INTEGRATION_VALIDATION.json",
+    "tools/check.py"
+  ],
+  "unchanged_predecessor_files": 122,
+  "algorithm_data_files_unchanged": 37,
+  "original_npu_records_unchanged": 13,
+  "original_cpu_records_unchanged": 41,
+  "original_reference_archive_unchanged": true,
+  "brand_scan_pass": true
+}

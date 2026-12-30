@@ -1,0 +1,87 @@
+{
+  "formal_started": true,
+  "live_audits": {
+    "base": {
+      "episodes": 144,
+      "queries": 379,
+      "verified": 86,
+      "wrong": 0
+    },
+    "imitation": {
+      "episodes": 144,
+      "queries": 367,
+      "verified": 81,
+      "wrong": 0
+    },
+    "regret": {
+      "episodes": 144,
+      "queries": 339,
+      "verified": 86,
+      "wrong": 0
+    }
+  },
+  "matched": true,
+  "metrics": {
+    "base": {
+      "expected": {
+        "correct": 0.35550115958750317,
+        "cost": 0.24805451278309437,
+        "defer": 0.6444988547897891,
+        "utility": 0.1074466468044088,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.34283854166666666,
+        "cost": 0.21174305555555553,
+        "defer": 0.6571614583333332,
+        "utility": 0.13109548611111113,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.5,
+      "mean_regret": 0.1100750545844801,
+      "n": 64
+    },
+    "imitation": {
+      "expected": {
+        "correct": 0.3591755109029893,
+        "cost": 0.24948016797589498,
+        "defer": 0.6408245045365929,
+        "utility": 0.1096953429270943,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.3586371527777777,
+        "cost": 0.21582638888888894,
+        "defer": 0.6413628472222223,
+        "utility": 0.1428107638888889,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.75,
+      "mean_regret": 0.10782635846179457,
+      "n": 64
+    },
+    "regret": {
+      "expected": {
+        "correct": 0.38369041448895846,
+        "cost": 0.2504113417347661,
+        "defer": 0.616309592418199,
+        "utility": 0.1332790727541923,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.3862413194444444,
+        "cost": 0.22343229166666675,
+        "defer": 0.6137586805555555,
+        "utility": 0.16280902777777778,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.375,
+      "mean_regret": 0.08424262863469657,
+      "n": 64
+    }
+  },
+  "model": "qwen25-coder-7b",
+  "seed": 43,
+  "status": "FORMAL_RUN_COMPLETE",
+  "study_stage": "formal"
+}

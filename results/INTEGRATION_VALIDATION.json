@@ -1,0 +1,59 @@
+{
+  "status": "LOCAL_INTEGRATION_PASS",
+  "scope": "Standalone evidence-guided post-training with runtime verification; no dependency on an unrelated private framework or prior paper experiments.",
+  "tests": {
+    "clean_archive_extract_and_offline": true,
+    "exact_dp_instances": 540,
+    "robust_prior_corners": 196236,
+    "supervision_actions": 1597,
+    "cpu_seeds": [
+      17,
+      29,
+      43
+    ],
+    "cpu_full_regret_results_json_equal": true,
+    "learned_runtime_replay": 24,
+    "npu_archived_run_files_byte_equal": 13,
+    "npu_archived_eval_rows_recomputed": 72,
+    "live_executed_trajectories_equal": 132,
+    "live_verified": 50,
+    "live_wrong": 0,
+    "live_queries": 157,
+    "actual_tiny_qwen2_peft_forward_backward_update": true,
+    "standalone_wheel_install": true,
+    "adapter_evidence_export_fixture": true
+  },
+  "cpu_expected_utility": {
+    "imitation": {
+      "greedy": 0.14479243827160493,
+      "stochastic": 0.1397010306948451
+    },
+    "regret": {
+      "greedy": 0.17702199074074074,
+      "stochastic": 0.17314044467414377
+    }
+  },
+  "unchanged_npu_bytes": {
+    "math_policy.py": "5695820cffcddf94db8e93c48dfbbfe89c8c96a7ec05184932efb8cc77e37ad9",
+    "core.py": "72bdb42c2fb12f071600f2af63f83c0e6f639f8b60bfe4db08ee482474d88228",
+    "worker.py": "e6222ddf0541f9e74fae093b1bee2d38fb56014e116b49b3e5f8ca2b63b21b24",
+    "panel.json": "f54e80e1bee53b116d95cc41277a93f5643053d62ca01ef548fcb17826ba942b",
+    "protocol.json": "b0e458d742a3aa0270aaa602cd2a467803a527743814cc7b76b16841baf182e8",
+    "supervision_train.json": "f745544b8fe243e03a8a47d3f823df0a7f0f508cfba8e38d5b40100863ff11a9",
+    "supervision_calibration.json": "08249ef8ddefaba47bb8826edfd6ed646c8934c27dcf1a79ced76005f90d975d",
+    "supervision_heldout.json": "60cbf87a166d99c0a5906279b2142f3a5f2991148b09ef7be868254c79efa244"
+  },
+  "unchanged_npu_functions_ast": [
+    "init",
+    "param_hash",
+    "train",
+    "evaluate",
+    "summary"
+  ],
+  "limits": [
+    "The integrated 7B NPU entrypoint has not yet been run on Ascend. The original Qwen seed-17 run passed all seven gates.",
+    "The NPU score/gradient path has been exercised with a real tiny CPU Qwen2/PEFT model, not a 7B NPU model.",
+    "The original returned preflight evidence did not contain NPU adapter binaries. New runs export adapter binaries.",
+    "No bitwise NPU result guarantee or completed formal multi-model experiment is claimed."
+  ]
+}

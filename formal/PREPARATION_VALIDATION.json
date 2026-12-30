@@ -1,0 +1,32 @@
+{
+  "status": "FORMAL_PREPARATION_LOCAL_PASS",
+  "frozen_preflight_files": 131,
+  "fresh_distinct_sources": 128,
+  "fresh_pairs": 64,
+  "exact_fresh_actions": 1116,
+  "source_pool": 974,
+  "excluded_prior_sources": 427,
+  "fresh_candidates": 474,
+  "dataset_rebuilt_byte_identical": true,
+  "all_1116_terminal_ablation_checks_pass": true,
+  "formal_tests": 5,
+  "complete_matrix_pipeline_software_fixture_pass": true,
+  "prior_preflight_evidence_sha": "f2654c720ab315ec257827858457bc1d4674b5b9cfd929444b773509eb7cf8d8",
+  "training_models": [
+    "qwen25-coder-7b",
+    "olmo-hybrid-7b"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "trained_arms": 12,
+  "total_model_scoring_arms": 18,
+  "formal_npu_started": false,
+  "notes": [
+    "No formal model results were generated locally. The complete matrix test used synthetic software fixtures in a temporary directory only.",
+    "Olmo real NPU model ABI is checked before launching formal runs.",
+    "Novel test source IDs/fingerprints within the same MBPP task-derived finite-world domain."
+  ]
+}

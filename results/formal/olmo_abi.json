@@ -1,0 +1,15 @@
+{
+  "formal_test_read": false,
+  "gradient": {
+    "imitation": 1.7625267505645752,
+    "regret": 0.023829393088817596
+  },
+  "labels": [
+    9642,
+    2822
+  ],
+  "model": "olmo-hybrid-7b",
+  "revision": "15ec262d91de5a2729e445a1c190c17573239a8a",
+  "status": "FORMAL_MODEL_ABI_PASS",
+  "training_source": "mbpp-239+mbpp-295"
+}

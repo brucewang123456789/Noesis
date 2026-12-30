@@ -1,0 +1,17 @@
+[
+ ["numpy","numpy",">=1.19.2,<2","numpy==1.26.4"],
+ ["protobuf","google.protobuf",">=3.20,<3.21","protobuf==3.20.3"],
+ ["decorator","decorator",">=4.4.0","decorator==5.2.1"],
+ ["sympy","sympy",">=1.5.1","sympy==1.14.0"],
+ ["cffi","cffi",">=1.12.3","cffi==1.17.1"],
+ ["pycparser","pycparser","","pycparser==2.22"],
+ ["attrs","attrs","","attrs==25.3.0"],
+ ["Cython","Cython","","Cython==3.1.3"],
+ ["PyYAML","yaml","","PyYAML==6.0.2"],
+ ["pathlib2","pathlib2","","pathlib2==2.3.7.post1"],
+ ["six","six","","six==1.17.0"],
+ ["scipy","scipy","","scipy==1.15.3"],
+ ["requests","requests","","requests==2.32.5"],
+ ["psutil","psutil","","psutil==7.0.0"],
+ ["absl-py","absl","","absl-py==2.3.1"]
+]

@@ -1,0 +1,13 @@
+{
+  "backbone_dtype": "bfloat16",
+  "device": "Ascend910B2",
+  "eval_pairs": 64,
+  "eval_seconds": 192.45365278585814,
+  "live_audit_seconds": 33.387524908874184,
+  "load_seconds": 4.216353092808276,
+  "peak_allocated_bytes": 17651762688,
+  "peak_reserved_bytes": 18115198976,
+  "train_seconds": 1591.7499050651677,
+  "training_pairs": 54,
+  "training_updates": 54
+}

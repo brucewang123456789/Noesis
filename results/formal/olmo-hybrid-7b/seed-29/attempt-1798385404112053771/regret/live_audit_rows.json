@@ -1,0 +1,4505 @@
+[
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 0,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "6"
+      },
+      {
+        "after": 1,
+        "before": 63,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 0, 6: 0, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "candidate": 0,
+      "status": "VERIFIED"
+    },
+    "target": 0
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "6"
+      },
+      {
+        "after": 2,
+        "before": 63,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 1, 6: 1, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 1
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 2,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "6"
+      },
+      {
+        "after": 4,
+        "before": 63,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 2, 8: 2, 18: 2, 9: 2}"
+      }
+    ],
+    "receipt": {
+      "candidate": 2,
+      "status": "VERIFIED"
+    },
+    "target": 2
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 3,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "6"
+      },
+      {
+        "after": 8,
+        "before": 63,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 2, 6: 2, 7: 1, 8: 1, 18: 1, 9: 1}"
+      }
+    ],
+    "receipt": {
+      "candidate": 3,
+      "status": "VERIFIED"
+    },
+    "target": 3
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 4,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "6"
+      },
+      {
+        "after": 16,
+        "before": 63,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 4,
+      "status": "VERIFIED"
+    },
+    "target": 4
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 5,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "6"
+      },
+      {
+        "after": 32,
+        "before": 63,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 6, 6: 6, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 5,
+      "status": "VERIFIED"
+    },
+    "target": 5
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 6,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "3"
+      },
+      {
+        "after": 64,
+        "before": 4032,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 0, 6: 0, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "candidate": 6,
+      "status": "VERIFIED"
+    },
+    "target": 6
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "3"
+      },
+      {
+        "after": 128,
+        "before": 4032,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 1, 6: 1, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 7
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 8,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "3"
+      },
+      {
+        "after": 256,
+        "before": 4032,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 2, 8: 2, 18: 2, 9: 2}"
+      }
+    ],
+    "receipt": {
+      "candidate": 8,
+      "status": "VERIFIED"
+    },
+    "target": 8
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 9,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "3"
+      },
+      {
+        "after": 512,
+        "before": 4032,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 2, 6: 2, 7: 1, 8: 1, 18: 1, 9: 1}"
+      }
+    ],
+    "receipt": {
+      "candidate": 9,
+      "status": "VERIFIED"
+    },
+    "target": 9
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 10,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "3"
+      },
+      {
+        "after": 1024,
+        "before": 4032,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 10,
+      "status": "VERIFIED"
+    },
+    "target": 10
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 11,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "3"
+      },
+      {
+        "after": 2048,
+        "before": 4032,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 6, 6: 6, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 11,
+      "status": "VERIFIED"
+    },
+    "target": 11
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 12,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "9"
+      },
+      {
+        "after": 4096,
+        "before": 258048,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 0, 6: 0, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "candidate": 12,
+      "status": "VERIFIED"
+    },
+    "target": 12
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "9"
+      },
+      {
+        "after": 8192,
+        "before": 258048,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 1, 6: 1, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 13
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 14,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "9"
+      },
+      {
+        "after": 16384,
+        "before": 258048,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 2, 8: 2, 18: 2, 9: 2}"
+      }
+    ],
+    "receipt": {
+      "candidate": 14,
+      "status": "VERIFIED"
+    },
+    "target": 14
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 15,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "9"
+      },
+      {
+        "after": 32768,
+        "before": 258048,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 2, 6: 2, 7: 1, 8: 1, 18: 1, 9: 1}"
+      }
+    ],
+    "receipt": {
+      "candidate": 15,
+      "status": "VERIFIED"
+    },
+    "target": 15
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 16,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "9"
+      },
+      {
+        "after": 65536,
+        "before": 258048,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 16,
+      "status": "VERIFIED"
+    },
+    "target": 16
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 17,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "9"
+      },
+      {
+        "after": 131072,
+        "before": 258048,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 6, 6: 6, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 17,
+      "status": "VERIFIED"
+    },
+    "target": 17
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "5"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 18
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "5"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 19
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "5"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 20
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "5"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 21
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "5"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 22
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "5"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 23
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 24,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 16777216,
+        "before": 1056964608,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 0, 6: 0, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "candidate": 24,
+      "status": "VERIFIED"
+    },
+    "target": 24
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 33554432,
+        "before": 1056964608,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 1, 6: 1, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 25
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 26,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 67108864,
+        "before": 1056964608,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 2, 8: 2, 18: 2, 9: 2}"
+      }
+    ],
+    "receipt": {
+      "candidate": 26,
+      "status": "VERIFIED"
+    },
+    "target": 26
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 27,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 134217728,
+        "before": 1056964608,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 2, 6: 2, 7: 1, 8: 1, 18: 1, 9: 1}"
+      }
+    ],
+    "receipt": {
+      "candidate": 27,
+      "status": "VERIFIED"
+    },
+    "target": 27
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 28,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 268435456,
+        "before": 1056964608,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 28,
+      "status": "VERIFIED"
+    },
+    "target": 28
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 29,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 536870912,
+        "before": 1056964608,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 6, 6: 6, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 29,
+      "status": "VERIFIED"
+    },
+    "target": 29
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 30,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 1073741824,
+        "before": 67645734912,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 0, 6: 0, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "candidate": 30,
+      "status": "VERIFIED"
+    },
+    "target": 30
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 2147483648,
+        "before": 67645734912,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 1, 6: 1, 7: 0, 8: 0, 18: 0, 9: 0}"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 31
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 32,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 4294967296,
+        "before": 67645734912,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 2, 8: 2, 18: 2, 9: 2}"
+      }
+    ],
+    "receipt": {
+      "candidate": 32,
+      "status": "VERIFIED"
+    },
+    "target": 32
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 33,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 8589934592,
+        "before": 67645734912,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 2, 6: 2, 7: 1, 8: 1, 18: 1, 9: 1}"
+      }
+    ],
+    "receipt": {
+      "candidate": 33,
+      "status": "VERIFIED"
+    },
+    "target": 33
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 34,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 17179869184,
+        "before": 67645734912,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 4, 6: 4, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 34,
+      "status": "VERIFIED"
+    },
+    "target": 34
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 35,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-527+mbpp-512",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 13,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 34359738368,
+        "before": 67645734912,
+        "query": 15,
+        "remaining": 1,
+        "value": "{5: 6, 6: 6, 7: 3, 8: 3, 18: 3, 9: 3}"
+      }
+    ],
+    "receipt": {
+      "candidate": 35,
+      "status": "VERIFIED"
+    },
+    "target": 35
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 0
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 1,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 2181570690,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 2,
+        "before": 2181570690,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 28)"
+      }
+    ],
+    "receipt": {
+      "candidate": 1,
+      "status": "VERIFIED"
+    },
+    "target": 1
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 2
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 3,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 8726282760,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 8,
+        "before": 8726282760,
+        "query": 0,
+        "remaining": 0,
+        "value": "('Two solutions', 28)"
+      }
+    ],
+    "receipt": {
+      "candidate": 3,
+      "status": "VERIFIED"
+    },
+    "target": 3
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 4
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 5,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 34905131040,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 32,
+        "before": 34905131040,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 28)"
+      }
+    ],
+    "receipt": {
+      "candidate": 5,
+      "status": "VERIFIED"
+    },
+    "target": 5
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 6
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 7,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 2181570690,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 33554560,
+        "before": 2181570690,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 29)"
+      },
+      {
+        "after": 128,
+        "before": 33554560,
+        "query": 1,
+        "remaining": 0,
+        "value": "('one solution', 0)"
+      }
+    ],
+    "receipt": {
+      "candidate": 7,
+      "status": "VERIFIED"
+    },
+    "target": 7
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 8
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 8726282760,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 134218240,
+        "before": 8726282760,
+        "query": 0,
+        "remaining": 0,
+        "value": "('Two solutions', 29)"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 9
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 10
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 11,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 34905131040,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 536872960,
+        "before": 34905131040,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 29)"
+      },
+      {
+        "after": 2048,
+        "before": 536872960,
+        "query": 1,
+        "remaining": 0,
+        "value": "('one solution', 0)"
+      }
+    ],
+    "receipt": {
+      "candidate": 11,
+      "status": "VERIFIED"
+    },
+    "target": 11
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 12
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 13,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 2181570690,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 8192,
+        "before": 2181570690,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 30)"
+      }
+    ],
+    "receipt": {
+      "candidate": 13,
+      "status": "VERIFIED"
+    },
+    "target": 13
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 14
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 15,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 8726282760,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 32768,
+        "before": 8726282760,
+        "query": 0,
+        "remaining": 0,
+        "value": "('Two solutions', 30)"
+      }
+    ],
+    "receipt": {
+      "candidate": 15,
+      "status": "VERIFIED"
+    },
+    "target": 15
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 16
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 17,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 34905131040,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 131072,
+        "before": 34905131040,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 30)"
+      }
+    ],
+    "receipt": {
+      "candidate": 17,
+      "status": "VERIFIED"
+    },
+    "target": 17
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 18
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 19,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 2181570690,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 524288,
+        "before": 2181570690,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 2381)"
+      }
+    ],
+    "receipt": {
+      "candidate": 19,
+      "status": "VERIFIED"
+    },
+    "target": 19
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 20
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 21,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 8726282760,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 2097152,
+        "before": 8726282760,
+        "query": 0,
+        "remaining": 0,
+        "value": "('Two solutions', 2381)"
+      }
+    ],
+    "receipt": {
+      "candidate": 21,
+      "status": "VERIFIED"
+    },
+    "target": 21
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 22
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 23,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 34905131040,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 8388608,
+        "before": 34905131040,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 2381)"
+      }
+    ],
+    "receipt": {
+      "candidate": 23,
+      "status": "VERIFIED"
+    },
+    "target": 23
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 24
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 2181570690,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 33554560,
+        "before": 2181570690,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 29)"
+      },
+      {
+        "after": 33554432,
+        "before": 33554560,
+        "query": 1,
+        "remaining": 0,
+        "value": "None"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 25
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 26
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 8726282760,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 134218240,
+        "before": 8726282760,
+        "query": 0,
+        "remaining": 0,
+        "value": "('Two solutions', 29)"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 27
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 28
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 34905131040,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 536872960,
+        "before": 34905131040,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 29)"
+      },
+      {
+        "after": 536870912,
+        "before": 536872960,
+        "query": 1,
+        "remaining": 0,
+        "value": "None"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 29
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 30
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 31,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 2181570690,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "2"
+      },
+      {
+        "after": 2147483648,
+        "before": 2181570690,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 19)"
+      }
+    ],
+    "receipt": {
+      "candidate": 31,
+      "status": "VERIFIED"
+    },
+    "target": 31
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 32
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 33,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 8726282760,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 8589934592,
+        "before": 8726282760,
+        "query": 0,
+        "remaining": 0,
+        "value": "('Two solutions', 19)"
+      }
+    ],
+    "receipt": {
+      "candidate": 33,
+      "status": "VERIFIED"
+    },
+    "target": 33
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 31632775005,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 22906492245,
+        "before": 31632775005,
+        "query": 4,
+        "remaining": 1,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 34
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 35,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-963+mbpp-489",
+    "observations": [
+      {
+        "after": 34905131040,
+        "before": 68719476735,
+        "query": 7,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 34359738368,
+        "before": 34905131040,
+        "query": 0,
+        "remaining": 1,
+        "value": "('Two solutions', 19)"
+      }
+    ],
+    "receipt": {
+      "candidate": 35,
+      "status": "VERIFIED"
+    },
+    "target": 35
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 0,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 1090523137,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "4"
+      },
+      {
+        "after": 1,
+        "before": 1090523137,
+        "query": 11,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 0,
+      "status": "VERIFIED"
+    },
+    "target": 0
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 10905231370,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "16"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 1
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 2,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 4362092548,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "8"
+      },
+      {
+        "after": 4,
+        "before": 4362092548,
+        "query": 11,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 2,
+      "status": "VERIFIED"
+    },
+    "target": 2
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 10905231370,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "16"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 3
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 4,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 17448370192,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "12"
+      },
+      {
+        "after": 16,
+        "before": 17448370192,
+        "query": 11,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 4,
+      "status": "VERIFIED"
+    },
+    "target": 4
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 5,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 34896740384,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "2"
+      },
+      {
+        "after": 32,
+        "before": 34896740384,
+        "query": 11,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 5,
+      "status": "VERIFIED"
+    },
+    "target": 5
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 6,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "-1"
+      },
+      {
+        "after": 576,
+        "before": 4032,
+        "query": 20,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 64,
+        "before": 576,
+        "query": 14,
+        "remaining": 0,
+        "value": "False"
+      }
+    ],
+    "receipt": {
+      "candidate": 6,
+      "status": "VERIFIED"
+    },
+    "target": 6
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "-1"
+      },
+      {
+        "after": 1152,
+        "before": 4032,
+        "query": 20,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 128,
+        "before": 1152,
+        "query": 15,
+        "remaining": 0,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 7
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 8,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "-1"
+      },
+      {
+        "after": 2304,
+        "before": 4032,
+        "query": 20,
+        "remaining": 1,
+        "value": "2"
+      },
+      {
+        "after": 256,
+        "before": 2304,
+        "query": 16,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 8,
+      "status": "VERIFIED"
+    },
+    "target": 8
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 9,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "-1"
+      },
+      {
+        "after": 576,
+        "before": 4032,
+        "query": 20,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 512,
+        "before": 576,
+        "query": 14,
+        "remaining": 0,
+        "value": "True"
+      }
+    ],
+    "receipt": {
+      "candidate": 9,
+      "status": "VERIFIED"
+    },
+    "target": 9
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 10,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "-1"
+      },
+      {
+        "after": 1152,
+        "before": 4032,
+        "query": 20,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 1024,
+        "before": 1152,
+        "query": 15,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 10,
+      "status": "VERIFIED"
+    },
+    "target": 10
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 11,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "-1"
+      },
+      {
+        "after": 2304,
+        "before": 4032,
+        "query": 20,
+        "remaining": 1,
+        "value": "2"
+      },
+      {
+        "after": 2048,
+        "before": 2304,
+        "query": 16,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 11,
+      "status": "VERIFIED"
+    },
+    "target": 11
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 12,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 1090523137,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "4"
+      },
+      {
+        "after": 4096,
+        "before": 1090523137,
+        "query": 11,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 12,
+      "status": "VERIFIED"
+    },
+    "target": 12
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 10905231370,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "16"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 13
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 14,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 4362092548,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "8"
+      },
+      {
+        "after": 16384,
+        "before": 4362092548,
+        "query": 11,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 14,
+      "status": "VERIFIED"
+    },
+    "target": 14
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 10905231370,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "16"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 15
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 16,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 17448370192,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "12"
+      },
+      {
+        "after": 65536,
+        "before": 17448370192,
+        "query": 11,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 16,
+      "status": "VERIFIED"
+    },
+    "target": 16
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 17,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 34896740384,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "2"
+      },
+      {
+        "after": 131072,
+        "before": 34896740384,
+        "query": 11,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 17,
+      "status": "VERIFIED"
+    },
+    "target": 17
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 18,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 2359296,
+        "before": 16515072,
+        "query": 20,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 262144,
+        "before": 2359296,
+        "query": 14,
+        "remaining": 0,
+        "value": "False"
+      }
+    ],
+    "receipt": {
+      "candidate": 18,
+      "status": "VERIFIED"
+    },
+    "target": 18
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 4718592,
+        "before": 16515072,
+        "query": 20,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 524288,
+        "before": 4718592,
+        "query": 15,
+        "remaining": 0,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 19
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 20,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 9437184,
+        "before": 16515072,
+        "query": 20,
+        "remaining": 1,
+        "value": "2"
+      },
+      {
+        "after": 1048576,
+        "before": 9437184,
+        "query": 16,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 20,
+      "status": "VERIFIED"
+    },
+    "target": 20
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 21,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 2359296,
+        "before": 16515072,
+        "query": 20,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 2097152,
+        "before": 2359296,
+        "query": 14,
+        "remaining": 0,
+        "value": "True"
+      }
+    ],
+    "receipt": {
+      "candidate": 21,
+      "status": "VERIFIED"
+    },
+    "target": 21
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 22,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 4718592,
+        "before": 16515072,
+        "query": 20,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 4194304,
+        "before": 4718592,
+        "query": 15,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 22,
+      "status": "VERIFIED"
+    },
+    "target": 22
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 23,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 9437184,
+        "before": 16515072,
+        "query": 20,
+        "remaining": 1,
+        "value": "2"
+      },
+      {
+        "after": 8388608,
+        "before": 9437184,
+        "query": 16,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 23,
+      "status": "VERIFIED"
+    },
+    "target": 23
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 24,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 1090523137,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "4"
+      },
+      {
+        "after": 16777216,
+        "before": 1090523137,
+        "query": 11,
+        "remaining": 0,
+        "value": "6"
+      }
+    ],
+    "receipt": {
+      "candidate": 24,
+      "status": "VERIFIED"
+    },
+    "target": 24
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 10905231370,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "16"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 25
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 26,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 4362092548,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "8"
+      },
+      {
+        "after": 67108864,
+        "before": 4362092548,
+        "query": 11,
+        "remaining": 0,
+        "value": "6"
+      }
+    ],
+    "receipt": {
+      "candidate": 26,
+      "status": "VERIFIED"
+    },
+    "target": 26
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 10905231370,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "16"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 27
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 28,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 17448370192,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "12"
+      },
+      {
+        "after": 268435456,
+        "before": 17448370192,
+        "query": 11,
+        "remaining": 0,
+        "value": "6"
+      }
+    ],
+    "receipt": {
+      "candidate": 28,
+      "status": "VERIFIED"
+    },
+    "target": 28
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 29,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 34896740384,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "2"
+      },
+      {
+        "after": 536870912,
+        "before": 34896740384,
+        "query": 11,
+        "remaining": 0,
+        "value": "6"
+      }
+    ],
+    "receipt": {
+      "candidate": 29,
+      "status": "VERIFIED"
+    },
+    "target": 29
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 1090523137,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "4"
+      },
+      {
+        "after": 1073741824,
+        "before": 1090523137,
+        "query": 11,
+        "remaining": 0,
+        "value": "4"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 30
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 10905231370,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "16"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 31
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 4362092548,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "8"
+      },
+      {
+        "after": 4294967296,
+        "before": 4362092548,
+        "query": 11,
+        "remaining": 0,
+        "value": "4"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 32
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 10905231370,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "16"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 33
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 17448370192,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "12"
+      },
+      {
+        "after": 17179869184,
+        "before": 17448370192,
+        "query": 11,
+        "remaining": 0,
+        "value": "4"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 34
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-329+mbpp-190",
+    "observations": [
+      {
+        "after": 68702957631,
+        "before": 68719476735,
+        "query": 4,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 34896740384,
+        "before": 68702957631,
+        "query": 21,
+        "remaining": 1,
+        "value": "2"
+      },
+      {
+        "after": 34359738368,
+        "before": 34896740384,
+        "query": 11,
+        "remaining": 0,
+        "value": "4"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 35
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 0,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 1,
+        "before": 63,
+        "query": 27,
+        "remaining": 1,
+        "value": "-1"
+      }
+    ],
+    "receipt": {
+      "candidate": 0,
+      "status": "VERIFIED"
+    },
+    "target": 0
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 1,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 34,
+        "before": 63,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 2,
+        "before": 34,
+        "query": 17,
+        "remaining": 0,
+        "value": "False"
+      }
+    ],
+    "receipt": {
+      "candidate": 1,
+      "status": "VERIFIED"
+    },
+    "target": 1
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 2,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 28,
+        "before": 63,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 4,
+        "before": 28,
+        "query": 21,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 2,
+      "status": "VERIFIED"
+    },
+    "target": 2
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 3,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 28,
+        "before": 63,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 8,
+        "before": 28,
+        "query": 21,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 3,
+      "status": "VERIFIED"
+    },
+    "target": 3
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 4,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 28,
+        "before": 63,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 16,
+        "before": 28,
+        "query": 21,
+        "remaining": 0,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "candidate": 4,
+      "status": "VERIFIED"
+    },
+    "target": 4
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 63,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "4"
+      },
+      {
+        "after": 34,
+        "before": 63,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 32,
+        "before": 34,
+        "query": 17,
+        "remaining": 0,
+        "value": "True"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 5
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 6,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 64,
+        "before": 4032,
+        "query": 27,
+        "remaining": 1,
+        "value": "-1"
+      }
+    ],
+    "receipt": {
+      "candidate": 6,
+      "status": "VERIFIED"
+    },
+    "target": 6
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 7,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 2176,
+        "before": 4032,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 128,
+        "before": 2176,
+        "query": 17,
+        "remaining": 0,
+        "value": "False"
+      }
+    ],
+    "receipt": {
+      "candidate": 7,
+      "status": "VERIFIED"
+    },
+    "target": 7
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 8,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 1792,
+        "before": 4032,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 256,
+        "before": 1792,
+        "query": 21,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 8,
+      "status": "VERIFIED"
+    },
+    "target": 8
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 9,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 1792,
+        "before": 4032,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 512,
+        "before": 1792,
+        "query": 21,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 9,
+      "status": "VERIFIED"
+    },
+    "target": 9
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 10,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 1792,
+        "before": 4032,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 1024,
+        "before": 1792,
+        "query": 21,
+        "remaining": 0,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "candidate": 10,
+      "status": "VERIFIED"
+    },
+    "target": 10
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 4032,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "0"
+      },
+      {
+        "after": 2176,
+        "before": 4032,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 2048,
+        "before": 2176,
+        "query": 17,
+        "remaining": 0,
+        "value": "True"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 11
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 12,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "8"
+      },
+      {
+        "after": 4096,
+        "before": 258048,
+        "query": 27,
+        "remaining": 1,
+        "value": "-1"
+      }
+    ],
+    "receipt": {
+      "candidate": 12,
+      "status": "VERIFIED"
+    },
+    "target": 12
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 13,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "8"
+      },
+      {
+        "after": 139264,
+        "before": 258048,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 8192,
+        "before": 139264,
+        "query": 17,
+        "remaining": 0,
+        "value": "False"
+      }
+    ],
+    "receipt": {
+      "candidate": 13,
+      "status": "VERIFIED"
+    },
+    "target": 13
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 14,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "8"
+      },
+      {
+        "after": 114688,
+        "before": 258048,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 16384,
+        "before": 114688,
+        "query": 21,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 14,
+      "status": "VERIFIED"
+    },
+    "target": 14
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 15,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "8"
+      },
+      {
+        "after": 114688,
+        "before": 258048,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 32768,
+        "before": 114688,
+        "query": 21,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 15,
+      "status": "VERIFIED"
+    },
+    "target": 15
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 16,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "8"
+      },
+      {
+        "after": 114688,
+        "before": 258048,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 65536,
+        "before": 114688,
+        "query": 21,
+        "remaining": 0,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "candidate": 16,
+      "status": "VERIFIED"
+    },
+    "target": 16
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 258048,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "8"
+      },
+      {
+        "after": 139264,
+        "before": 258048,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 131072,
+        "before": 139264,
+        "query": 17,
+        "remaining": 0,
+        "value": "True"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 17
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 18,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "7"
+      },
+      {
+        "after": 262144,
+        "before": 16515072,
+        "query": 27,
+        "remaining": 1,
+        "value": "-1"
+      }
+    ],
+    "receipt": {
+      "candidate": 18,
+      "status": "VERIFIED"
+    },
+    "target": 18
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 19,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "7"
+      },
+      {
+        "after": 8912896,
+        "before": 16515072,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 524288,
+        "before": 8912896,
+        "query": 17,
+        "remaining": 0,
+        "value": "False"
+      }
+    ],
+    "receipt": {
+      "candidate": 19,
+      "status": "VERIFIED"
+    },
+    "target": 19
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 20,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "7"
+      },
+      {
+        "after": 7340032,
+        "before": 16515072,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 1048576,
+        "before": 7340032,
+        "query": 21,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 20,
+      "status": "VERIFIED"
+    },
+    "target": 20
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 21,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "7"
+      },
+      {
+        "after": 7340032,
+        "before": 16515072,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 2097152,
+        "before": 7340032,
+        "query": 21,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 21,
+      "status": "VERIFIED"
+    },
+    "target": 21
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 22,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "7"
+      },
+      {
+        "after": 7340032,
+        "before": 16515072,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 4194304,
+        "before": 7340032,
+        "query": 21,
+        "remaining": 0,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "candidate": 22,
+      "status": "VERIFIED"
+    },
+    "target": 22
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 16515072,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "7"
+      },
+      {
+        "after": 8912896,
+        "before": 16515072,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 8388608,
+        "before": 8912896,
+        "query": 17,
+        "remaining": 0,
+        "value": "True"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 23
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 24
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 25
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 26
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 27
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 28
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 1056964608,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 29
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 30,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 1073741824,
+        "before": 67645734912,
+        "query": 27,
+        "remaining": 1,
+        "value": "-1"
+      }
+    ],
+    "receipt": {
+      "candidate": 30,
+      "status": "VERIFIED"
+    },
+    "target": 30
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 31,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 36507222016,
+        "before": 67645734912,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 2147483648,
+        "before": 36507222016,
+        "query": 17,
+        "remaining": 0,
+        "value": "False"
+      }
+    ],
+    "receipt": {
+      "candidate": 31,
+      "status": "VERIFIED"
+    },
+    "target": 31
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 32,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 30064771072,
+        "before": 67645734912,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 4294967296,
+        "before": 30064771072,
+        "query": 21,
+        "remaining": 0,
+        "value": "2"
+      }
+    ],
+    "receipt": {
+      "candidate": 32,
+      "status": "VERIFIED"
+    },
+    "target": 32
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 33,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 30064771072,
+        "before": 67645734912,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 8589934592,
+        "before": 30064771072,
+        "query": 21,
+        "remaining": 0,
+        "value": "0"
+      }
+    ],
+    "receipt": {
+      "candidate": 33,
+      "status": "VERIFIED"
+    },
+    "target": 33
+  },
+  {
+    "decision": {
+      "action": "nominate",
+      "candidate": 34,
+      "requires_independent_verification": true,
+      "robust_correct_lower_bound": "1"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 30064771072,
+        "before": 67645734912,
+        "query": 27,
+        "remaining": 1,
+        "value": "1"
+      },
+      {
+        "after": 17179869184,
+        "before": 30064771072,
+        "query": 21,
+        "remaining": 0,
+        "value": "1"
+      }
+    ],
+    "receipt": {
+      "candidate": 34,
+      "status": "VERIFIED"
+    },
+    "target": 34
+  },
+  {
+    "decision": {
+      "action": "defer",
+      "reason": "NO_POSITIVE_CERTIFIED_DECISION"
+    },
+    "id": "mbpp-386+mbpp-369",
+    "observations": [
+      {
+        "after": 67645734912,
+        "before": 68719476735,
+        "query": 15,
+        "remaining": 2,
+        "value": "1"
+      },
+      {
+        "after": 36507222016,
+        "before": 67645734912,
+        "query": 27,
+        "remaining": 1,
+        "value": "0"
+      },
+      {
+        "after": 34359738368,
+        "before": 36507222016,
+        "query": 17,
+        "remaining": 0,
+        "value": "True"
+      }
+    ],
+    "receipt": {
+      "status": "DEFER"
+    },
+    "target": 35
+  }
+]

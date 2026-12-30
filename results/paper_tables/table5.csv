@@ -1,0 +1,10 @@
+model,arm,trajectories,verified,wrong,deferred,queries
+olmo-hybrid-7b,base,432,240,0,192,1101
+olmo-hybrid-7b,imitation,432,250,0,182,1110
+olmo-hybrid-7b,regret,432,258,0,174,1042
+qwen25-coder-7b,base,432,258,0,174,1137
+qwen25-coder-7b,imitation,432,251,0,181,1123
+qwen25-coder-7b,regret,432,258,0,174,1042
+pooled,base,864,498,0,366,2238
+pooled,imitation,864,501,0,363,2233
+pooled,regret,864,516,0,348,2084

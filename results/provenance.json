@@ -1,0 +1,17 @@
+{
+  "original_inputs": {
+    "EvidenceValue_CPU_Research_and_Strategy.zip": {
+      "sha256": "efad38518a81477f5182fa9d02354ae6857a2f1d87dfcce47320b18ffa583529",
+      "bytes": 385219
+    },
+    "EvidenceValue_NPU_Preflight_910B.zip": {
+      "sha256": "636d52d734c341e3711aed47ddb63c3ae8e8d84452893fa8a928f9123bb469af",
+      "bytes": 199158
+    },
+    "evidence_value_npu.zip": {
+      "sha256": "7159bcbb0ee1c70f64a52cbfcb1b25be00b369450fdb6fed077b045ebf58f3f4",
+      "bytes": 313278
+    }
+  },
+  "scope": "Original CPU reference and Qwen NPU preflight; source integration alone does not create a new formal result."
+}

@@ -1,0 +1,87 @@
+{
+  "formal_started": true,
+  "live_audits": {
+    "base": {
+      "episodes": 144,
+      "queries": 367,
+      "verified": 80,
+      "wrong": 0
+    },
+    "imitation": {
+      "episodes": 144,
+      "queries": 367,
+      "verified": 80,
+      "wrong": 0
+    },
+    "regret": {
+      "episodes": 144,
+      "queries": 339,
+      "verified": 86,
+      "wrong": 0
+    }
+  },
+  "matched": true,
+  "metrics": {
+    "base": {
+      "expected": {
+        "correct": 0.34810771022586967,
+        "cost": 0.2416903596158583,
+        "defer": 0.6518922884644578,
+        "utility": 0.10641735061001154,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.37573784722222214,
+        "cost": 0.20704687500000002,
+        "defer": 0.6242621527777779,
+        "utility": 0.16869097222222224,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.1171875,
+      "mean_regret": 0.1111043507788773,
+      "n": 64
+    },
+    "imitation": {
+      "expected": {
+        "correct": 0.3716638783336546,
+        "cost": 0.2570964996368016,
+        "defer": 0.6283361174026344,
+        "utility": 0.11456737869685299,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.39826388888888886,
+        "cost": 0.22726562500000008,
+        "defer": 0.601736111111111,
+        "utility": 0.17099826388888895,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.15625,
+      "mean_regret": 0.10295432269203592,
+      "n": 64
+    },
+    "regret": {
+      "expected": {
+        "correct": 0.3828747041968067,
+        "cost": 0.2285386410519087,
+        "defer": 0.617125288680887,
+        "utility": 0.15433606314489814,
+        "wrong": 0.0
+      },
+      "greedy": {
+        "correct": 0.3807725694444443,
+        "cost": 0.20626909722222228,
+        "defer": 0.6192274305555556,
+        "utility": 0.1745034722222222,
+        "wrong": 0.0
+      },
+      "max_order_score_delta": 0.2890625,
+      "mean_regret": 0.06318563824399075,
+      "n": 64
+    }
+  },
+  "model": "olmo-hybrid-7b",
+  "seed": 29,
+  "status": "FORMAL_RUN_COMPLETE",
+  "study_stage": "formal"
+}

@@ -1,0 +1,66 @@
+{
+  "3": {
+    "compact_seconds": 0.6667564639998886,
+    "compact_states": 12808,
+    "flat_states": 12803,
+    "full_seconds": 2.1125999649999585,
+    "means": {
+      "best_open_loop": {
+        "utility": 0.19796296296296295
+      },
+      "cheap": {
+        "correct": 0.09369212962962963,
+        "cost": 0.1994189814814815,
+        "defer": 0.9063078703703704,
+        "utility": -0.10572685185185185,
+        "wrong": 0.0
+      },
+      "entropy": {
+        "correct": 0.20121527777777778,
+        "cost": 0.21490046296296297,
+        "defer": 0.7987847222222222,
+        "utility": -0.013685185185185186,
+        "wrong": 0.0
+      },
+      "fixed": {
+        "correct": 0.09369212962962963,
+        "cost": 0.2142800925925926,
+        "defer": 0.9063078703703704,
+        "utility": -0.12058796296296297,
+        "wrong": 0.0
+      },
+      "myopic": {
+        "correct": 0.0,
+        "cost": 0.0,
+        "defer": 1.0,
+        "utility": 0.0,
+        "wrong": 0.0
+      },
+      "optimal": {
+        "correct": 0.39184027777777775,
+        "cost": 0.18542476851851852,
+        "defer": 0.6081597222222223,
+        "utility": 0.20641550925925928,
+        "wrong": 0.0
+      },
+      "random": {
+        "correct": 0.15265340967601457,
+        "cost": 0.3063045908456287,
+        "defer": 0.8473465903239854,
+        "utility": -0.15365118116961413,
+        "wrong": 0.0
+      }
+    },
+    "merged": 3100,
+    "n": 24,
+    "pruned": 2473,
+    "strict_vs_myopic": 22,
+    "strict_vs_open": 12,
+    "synergy": 22
+  },
+  "4": {
+    "reason": "stopped optional exact open-loop permutation enumeration to bound CPU work",
+    "status": "NOT_COMPLETED"
+  },
+  "factor_check": 400
+}

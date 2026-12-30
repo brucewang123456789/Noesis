@@ -1,0 +1,52 @@
+{
+  "alpha": 0.1,
+  "calibration": {
+    "calibrated_error_coverage": 18,
+    "correct": {
+      "learned": 0.396141975308642,
+      "oracle": 0.42623456790123465,
+      "truncated": 0.28595679012345676
+    },
+    "match": 6,
+    "mean_regret": 0.04125771604938272,
+    "n": 18,
+    "regret_bound_coverage": 18,
+    "utility": {
+      "learned": 0.16593518518518519,
+      "oracle": 0.2071929012345679,
+      "truncated": 0.11960185185185185
+    },
+    "wrong": {
+      "learned": 0.0,
+      "oracle": 0.0,
+      "truncated": 0.0
+    }
+  },
+  "calibration_pairs": 18,
+  "delta": 0.2768533690898062,
+  "heldout": {
+    "calibrated_error_coverage": 20,
+    "correct": {
+      "learned": 0.3398148148148148,
+      "oracle": 0.39184027777777786,
+      "truncated": 0.2949074074074074
+    },
+    "match": 12,
+    "mean_regret": 0.03050462962962963,
+    "n": 24,
+    "regret_bound_coverage": 24,
+    "utility": {
+      "learned": 0.17591087962962962,
+      "oracle": 0.20641550925925925,
+      "truncated": 0.15160185185185185
+    },
+    "wrong": {
+      "learned": 0.0,
+      "oracle": 0.0,
+      "truncated": 0.0
+    }
+  },
+  "theoretical_regret_bound": 0.5537067381796124,
+  "train_pairs": 54,
+  "train_queries": 820
+}

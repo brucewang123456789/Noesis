@@ -1,0 +1,19 @@
+{
+  "action_chunk": 4,
+  "alpha": 16,
+  "epochs": 2,
+  "formal_enabled": true,
+  "formal_panel_sha256": "7ff9e0803898ad19c66262eeac845d70f922a809b7dd4c7c7afeb0d64c4e4ab5",
+  "formal_study_protocol_sha256": "cbb5bc78a3dcd38f8b4af8e4bbf33283459df7fe62267061852003e0370a63b0",
+  "grad_clip": 1.0,
+  "gradient_accumulation": 2,
+  "learning_rate": 3e-05,
+  "max_prompt_tokens": 512,
+  "min_expected_gain": 0.015,
+  "min_greedy_gain": 0.0,
+  "min_positive_sources": 13,
+  "model": "olmo-hybrid-7b",
+  "rank": 8,
+  "repo": "allenai/Olmo-Hybrid-Instruct-SFT-7B",
+  "seed": 43
+}
