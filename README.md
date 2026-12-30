@@ -54,6 +54,22 @@ Here, $Q(s,a)$ is the exact finite-budget net decision value of legal action $a$
 
 ## Quick start
 
+> **CPU vs. NPU.** CPU execution is provided solely to help users verify the project, its mathematical implementation, archived results and integration paths. Full model post-training and accelerator experiments require a user-provisioned Ascend NPU environment; Noesis does not provide NPU hardware, drivers, CANN, or pretrained model weights.
+
+### Environment and dependencies
+
+| Component | CPU verification | Ascend model training and evaluation |
+|---|---|---|
+| Operating system | Linux; Bash; Python 3.11+ (CI uses 3.12) | Linux; Bash; Python 3.11 |
+| Hardware | CPU; no accelerator or pretrained weights required | One visible Ascend NPU; reference experiments validated on 910B2 |
+| Native runtime | `libseccomp.so.2` for isolated execution (Debian/Ubuntu: `libseccomp2`) | Compatible Ascend driver, firmware and CANN toolkit; `libseccomp.so.2`; `flock` (util-linux) |
+| PyTorch | Not required for offline/NumPy checks; CPU model integration uses `torch==2.7.1` | Provider-installed `torch==2.9.0+cpu` and `torch_npu==2.9.0` for exact formal reproduction |
+| Model libraries | Optional model fixture: Transformers 5.3.0, PEFT 0.18.1, Accelerate >= 0.30, Safetensors >= 0.4.3 | Transformers 5.3.0, PEFT 0.18.1, Accelerate 1.12.0, Hugging Face Hub 1.33.0, Tokenizers 0.22.2, fsspec[http] 2025.3.0, Safetensors >= 0.4.3 |
+| Numerical verification | NumPy >= 1.24, SciPy >= 1.11, scikit-learn >= 1.3 | NumPy and the provider's compatible native dependencies; the optional CANN 8.5 overlay uses the pinned inventory in `infrastructure/cann85-dependencies.json` |
+| Storage | Writable checkout and run directory | Local immutable model snapshots, writable runtime and experiment directories, capacity for model weights, LoRA adapters and logs |
+
+The package's Python extras are declared in [`pyproject.toml`](pyproject.toml). The full Python requirements are listed in [`requirements.txt`](requirements.txt), and accelerator-side pins in [`infrastructure/requirements-ascend.txt`](infrastructure/requirements-ascend.txt). The bootstrap preserves the provider's native Torch/Torch-NPU installation; do not upgrade or replace it through a generic pip installation. The reference is a single-device configuration, not a validated minimum memory specification or a claim of compatibility across every Ascend model.
+
 ### 1. Verify the release (no accelerator or model weights required)
 
 ```bash
@@ -67,38 +83,88 @@ Requires Linux, Bash and Python 3.11+. Success is reported as `EVIDENCE_GUIDED_P
 ### 2. Execute the CPU reference
 
 ```bash
-python3 -m pip install ".[cpu]"
+# Debian/Ubuntu hosts, if not already installed:
+sudo apt-get install -y python3-venv libseccomp2
+
+python3 -m venv .venv-cpu
+source .venv-cpu/bin/activate
+python -m pip install ".[cpu]"
 bash run.sh cpu --live
 ```
 
-The CPU reference runs the exact planner, matched three-seed policy learning, and independent execution replay. The execution worker requires Linux and `libseccomp.so.2`. New outputs are written under `runs/`.
+The CPU reference runs the exact planner, matched three-seed policy learning, and independent execution replay. New outputs are written under `runs/`.
+
+To additionally verify the real model-scoring, loss-gradient and LoRA update path on a tiny, randomly initialized CPU model:
+
+```bash
+python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
+python -m pip install ".[model]"
+python -B tests/evidence_value_model_cpu.py
+```
+
+These checks validate implementation behavior, not the reported 7B NPU training results.
 
 ### 3. Prepare an Ascend runtime
 
-The verified reference environment is Python 3.11, PyTorch 2.9.0+cpu, torch_npu 2.9.0, Transformers 5.3.0 and PEFT 0.18.1 on Ascend 910B2. The host CANN and driver stack must be compatible with torch_npu.
+The verified reference environment is Python 3.11, PyTorch 2.9.0+cpu, torch_npu 2.9.0, Transformers 5.3.0 and PEFT 0.18.1 on Ascend 910B2. Users must provision their own driver/CANN-compatible NPU host and select its Python interpreter (not the CPU verification venv). Confirm the device is available before installing the Python dependencies.
 
 ```bash
-# Reuse a previously verified runtime and its locked model.
-bash run.sh preflight --reuse-root /path/to/verified-project
+# Check the user-provisioned accelerator and expose one logical device.
+npu-smi info
+export ASCEND_RT_VISIBLE_DEVICES=0
 
-# Or prepare an isolated environment on a compatible provider image.
+```
+
+Choose one of the following routes.
+
+**Option A: reuse a previously verified runtime and its locked model.**
+
+```bash
+bash run.sh preflight --reuse-root /path/to/verified-project
+```
+
+**Option B: prepare a fresh isolated environment on a compatible provider image.**
+
+```bash
 PYTHON_BIN=/path/to/provider/python3.11 bash run.sh bootstrap --install
+# On CANN 8.5 hosts that require the documented dependency overlay,
+# append --cann85-overlay to the bootstrap command above.
+# An explicit pip mirror can be selected with --index-url.
 
 # Lock a local Qwen reference snapshot.
 bash run.sh model --model-path /path/to/pinned/snapshot
 # Or explicitly acquire the pinned snapshot:
 # bash run.sh model --download
+
+# Run the preserved preflight with the newly prepared profile and model lock.
+bash run.sh preflight --runtime-profile runtime/profile.json \
+  --model-lock models/models.lock.json
 ```
 
-Reuse does not modify the existing environment or download checkpoints. A fresh setup must pass real NPU operator and gradient checks. See [Ascend runtime preparation](docs/ASCEND_RUNTIME.md) for model locking, CANN overlays, and compatibility requirements.
+Reuse does not modify the existing environment or download checkpoints. A fresh setup creates an isolated virtual environment and writes `runtime/profile.json` only after real NPU BF16 operator and gradient checks pass (`STANDALONE_ASCEND_RUNTIME_READY`). For this fresh setup route, the preflight uses that successful profile and a SHA-256-verified checkpoint lock. See [Ascend runtime preparation](docs/ASCEND_RUNTIME.md) for model locking, CANN overlays, and compatibility requirements.
 
 ### 4. Reproduce the formal experiment
 
 ```bash
+# Reuse the verified runtime containing both locked reference models.
 bash run_formal.sh --reuse-root /path/to/verified-project
+
+# Alternatively, use a successfully bootstrapped runtime and a two-model lock.
+# Do not execute both commands unless two independent studies are intended.
+# bash run_formal.sh --runtime-profile runtime/profile.json \
+#   --model-lock /path/to/two-model-lock.json
 ```
 
-Both reference backbones must be present in the verified model lock. The launcher runs the fixed protocol for both 7B models with seeds 17, 29 and 43, evaluates the base, matched imitation and direct-regret arms, and reuses completed jobs only after validating their manifests. See [formal protocol](formal/README.md) and [data reproduction](docs/REPRODUCE_DATA.md).
+Both reference backbones must be present in the verified model lock. Each entry records its repository, exact revision, absolute local snapshot path and per-file SHA-256 digests. The historical revisions are:
+
+| Model | Repository | Reference revision |
+|---|---|---|
+| Olmo-Hybrid-Instruct-SFT-7B | `allenai/Olmo-Hybrid-Instruct-SFT-7B` | `15ec262d91de5a2729e445a1c190c17573239a8a` |
+| Qwen2.5-Coder-7B-Instruct | `Qwen/Qwen2.5-Coder-7B-Instruct` | `c03e6d358207e414f1eca0bb1891e29f1db0e242` |
+
+The Qwen model preparation command locks Qwen only. For exact formal reproduction, separately provision Olmo and verify both snapshots against the archived `identity.json` files under [`results/formal/`](results/formal/), using the corresponding keys `olmo-hybrid-7b` and `qwen25-coder-7b` in the combined model lock. The reference model weights are not distributed with Noesis. The formal launcher enforces the recorded Torch/Torch-NPU/Transformers/PEFT versions and a single visible NPU; a new accelerator configuration must pass its own hardware checks.
+
+The launcher runs the fixed protocol for both 7B models with seeds 17, 29 and 43, evaluates the base, matched imitation and direct-regret arms, and reuses completed jobs only after validating their manifests. See [formal protocol](formal/README.md) and [data reproduction](docs/REPRODUCE_DATA.md).
 
 ## Model and accelerator support
 
