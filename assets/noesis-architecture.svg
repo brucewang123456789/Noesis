@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880" role="img" aria-labelledby="title desc">
+<title id="title">Noesis architecture: evidence-guided post-training and independent runtime verification</title>
+<desc id="desc">Frozen decision tasks feed exact action values and observable features. A frozen language model with trainable LoRA learns the expected decision-regret objective. The trained root scorer selects a query or stopping action. Independent execution supplies observations; exact continuation, a risk gate and a verifier govern acceptance or deferral. Both phases share the verified Ascend infrastructure.</desc>
+<defs>
+<marker id="arrow-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#245fab"/></marker>
+<marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#087d79"/></marker>
+<marker id="arrow-violet" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#7951a8"/></marker>
+<marker id="arrow-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#52627a"/></marker>
+<marker id="arrow-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#a54a39"/></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="880" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="40" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#17263b" text-anchor="start">Noesis system architecture</text>
+<text x="32" y="66" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#52627a" text-anchor="start">Decision-value learning and externally governed acceptance</text>
+<rect x="32" y="87" width="658" height="690" rx="16" fill="#f9fbfe" stroke="#9dbde6" stroke-width="1.4"/>
+<rect x="750" y="87" width="658" height="690" rx="16" fill="#f8fcfa" stroke="#91ccbf" stroke-width="1.4"/>
+<rect x="48" y="103" width="42" height="32" rx="7" fill="#245fab" stroke="none" stroke-width="1.4"/>
+<text x="69" y="125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">01</text>
+<text x="101" y="126" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#245fab" text-anchor="start">POST-TRAINING</text>
+<text x="56" y="151" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#52627a" text-anchor="start">Learn the value of legal root actions</text>
+<rect x="766" y="103" width="42" height="32" rx="7" fill="#087d79" stroke="none" stroke-width="1.4"/>
+<text x="787" y="125" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">02</text>
+<text x="819" y="126" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#087d79" text-anchor="start">RUNTIME / HARNESS</text>
+<text x="774" y="151" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#52627a" text-anchor="start">Execute evidence and verify the terminal nomination</text>
+<rect x="56" y="174" width="610" height="58" rx="10" fill="#f3f6fa" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="361.0" y="200.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Frozen decision tasks</text>
+<text x="361.0" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Source-disjoint supervision · legal actions</text>
+<rect x="56" y="264" width="291" height="74" rx="10" fill="#edf5ff" stroke="#9dbde6" stroke-width="1.4"/>
+<text x="201.5" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Exact Bellman planner</text>
+<text x="201.5" y="319.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Finite-budget action values Q(s,a)</text>
+<rect x="375" y="264" width="291" height="74" rx="10" fill="#edf5ff" stroke="#9dbde6" stroke-width="1.4"/>
+<text x="520.5" y="298.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Observable action features</text>
+<text x="520.5" y="319.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">14 features per legal action</text>
+<polyline points="361,232 361,248 201,248 201,264" fill="none" stroke="#245fab" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="361,248 520,248 520,264" fill="none" stroke="#245fab" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="375" y="365" width="291" height="78" rx="10" fill="#f5effb" stroke="#c8b2df" stroke-width="1.4"/>
+<text x="520.5" y="401.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Frozen LLM + LoRA</text>
+<text x="520.5" y="422.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Trainable q/v projections</text>
+<polyline points="520,338 520,365" fill="none" stroke="#245fab" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="375" y="469" width="291" height="76" rx="10" fill="#edf5ff" stroke="#9dbde6" stroke-width="1.4"/>
+<text x="520.5" y="504.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Action distribution</text>
+<text x="520.5" y="525.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Yes/No logit difference · softmax</text>
+<polyline points="520,443 520,469" fill="none" stroke="#245fab" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="56" y="469" width="291" height="76" rx="10" fill="#f5effb" stroke="#c8b2df" stroke-width="1.4"/>
+<text x="201.5" y="504.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Expected decision-regret</text>
+<text x="201.5" y="525.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Σ π(a|s) [max Q − Q(s,a)]</text>
+<polyline points="201,338 201,469" fill="none" stroke="#245fab" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<polyline points="375,507 347,507" fill="none" stroke="#7951a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-violet)"/>
+<polyline points="201,545 201,587 678,587 678,404 666,404" fill="none" stroke="#7951a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-violet)" stroke-dasharray="6 5"/>
+<text x="340" y="610" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#7951a8" text-anchor="middle">AdamW · backpropagate into LoRA only</text>
+<rect x="56" y="650" width="610" height="91" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="75" y="677" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#17263b" text-anchor="start">Matched control</text>
+<text x="75" y="701" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#52627a" text-anchor="start">Imitation and direct regret share the frozen backbone,</text>
+<text x="75" y="723" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#52627a" text-anchor="start">inputs, initialization and optimizer schedule.</text>
+<rect x="774" y="174" width="610" height="58" rx="10" fill="#f3f6fa" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="1079.0" y="200.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Observed state + legal actions</text>
+<text x="1079.0" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Hypotheses, uncertainty, evidence costs and remaining budget</text>
+<rect x="774" y="263" width="610" height="69" rx="10" fill="#f5effb" stroke="#c8b2df" stroke-width="1.4"/>
+<text x="1079.0" y="294.5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Trained root-action scorer</text>
+<text x="1079.0" y="315.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Frozen LLM + learned LoRA; score legal root actions</text>
+<polyline points="1079,232 1079,263" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<polyline points="666,382 707,382 707,296 774,296" fill="none" stroke="#7951a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-violet)" stroke-dasharray="6 5"/>
+<text x="720" y="285" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#7951a8" text-anchor="middle">LoRA</text>
+<rect x="774" y="358" width="610" height="62" rx="10" fill="#e9f8f5" stroke="#91ccbf" stroke-width="1.4"/>
+<text x="1079.0" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Root action selection</text>
+<text x="1079.0" y="407.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Acquire evidence or stop (nominate / defer)</text>
+<polyline points="1079,332 1079,358" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="774" y="456" width="291" height="64" rx="10" fill="#e9f8f5" stroke="#91ccbf" stroke-width="1.4"/>
+<text x="919.5" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Independent query executor</text>
+<text x="919.5" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Real external observation</text>
+<polyline points="920,420 920,456" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="944" y="444" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087d79" text-anchor="start">Query</text>
+<rect x="774" y="545" width="291" height="64" rx="10" fill="#e9f8f5" stroke="#91ccbf" stroke-width="1.4"/>
+<text x="919.5" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Belief and budget update</text>
+<text x="919.5" y="595.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Posterior from observed outcome</text>
+<polyline points="920,520 920,545" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="774" y="635" width="291" height="65" rx="10" fill="#e9f8f5" stroke="#91ccbf" stroke-width="1.4"/>
+<text x="919.5" y="664.5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Exact continuation</text>
+<text x="919.5" y="685.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Next query or terminal decision</text>
+<polyline points="920,609 920,635" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<polyline points="774,668 761,668 761,488 774,488" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="919" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#52627a" text-anchor="middle">Repeat while acquisition is optimal</text>
+<text x="774" y="750" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#a54a39" text-anchor="start">Observation outside the modeled hypotheses → defer</text>
+<rect x="1093" y="456" width="291" height="64" rx="10" fill="#e9f8f5" stroke="#91ccbf" stroke-width="1.4"/>
+<text x="1238.5" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Risk / eligibility gate</text>
+<text x="1238.5" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Nominate only when admissible</text>
+<polyline points="1239,420 1239,456" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="1262" y="444" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087d79" text-anchor="start">Stop</text>
+<polyline points="1065,668 1079,668 1079,488 1093,488" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<text x="1071" y="622" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087d79" text-anchor="end">Stop</text>
+<rect x="1093" y="545" width="291" height="64" rx="10" fill="#e9f8f5" stroke="#91ccbf" stroke-width="1.4"/>
+<text x="1238.5" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Independent verifier</text>
+<text x="1238.5" y="595.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Verify the nominated candidate</text>
+<polyline points="1239,520 1239,545" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="1093" y="635" width="138" height="65" rx="10" fill="#e9f8f5" stroke="#91ccbf" stroke-width="1.4"/>
+<text x="1162.0" y="664.5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Accept</text>
+<text x="1162.0" y="685.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Verified</text>
+<rect x="1245" y="635" width="139" height="65" rx="10" fill="#fff3ef" stroke="#e0b8ae" stroke-width="1.4"/>
+<text x="1314.5" y="664.5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#17263b" text-anchor="middle">Defer</text>
+<text x="1314.5" y="685.5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52627a" text-anchor="middle">Not accepted</text>
+<polyline points="1191,609 1191,620 1162,620 1162,635" fill="none" stroke="#087d79" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<polyline points="1287,609 1287,620 1314,620 1314,635" fill="none" stroke="#a54a39" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+<polyline points="1384,488 1394,488 1394,667 1384,667" fill="none" stroke="#a54a39" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+<text x="1376" y="536" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#a54a39" text-anchor="end">Ineligible</text>
+<text x="1163" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#087d79" text-anchor="middle">Pass</text>
+<text x="1314" y="722" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#a54a39" text-anchor="middle">Fail / defer</text>
+<rect x="32" y="797" width="1376" height="63" rx="12" fill="#f3f6fa" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="52" y="822" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#52627a" text-anchor="start">SHARED ASCEND INFRASTRUCTURE</text>
+<text x="52" y="844" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#17263b" text-anchor="start">PyTorch + torch_npu / CANN</text>
+<text x="467" y="844" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#17263b" text-anchor="start">Transformers + PEFT</text>
+<text x="819" y="844" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#17263b" text-anchor="start">Pinned checkpoints · isolated runtime · SHA-256 provenance</text>
+</svg>
